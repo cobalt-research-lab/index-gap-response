@@ -1,0 +1,8 @@
+label,quantity,estimate,ci_lo,ci_hi,n,note
+POST-HOC EXPLORATORY,"rho(r,b), r at TB-mBJ level (H3 as specified)",0.017101127668719924,,,4088.0,CI in run H3 (RUN/05_h2_h3_h4/h2_h3_h4.json)
+POST-HOC EXPLORATORY,"rho(r_O,b), r at OptB88vdW level (alternative)",-0.13996068613542187,-0.1713263455465339,-0.10770297017768028,4088.0,"4,000 cluster resamples, between fit re-estimated each time"
+POST-HOC EXPLORATORY,robust SD of y about y = a + p u (H3 set),0.10141436019518311,,,4088.0,1.4826 x MAD
+POST-HOC EXPLORATORY,"noise SD per level, upper bound (= robust SD / sqrt 2)",0.07171078180370906,,,4088.0,all residual scatter attributed to noise
+POST-HOC EXPLORATORY,placebo entries with Delta exactly 0,1.0,,,82.0,
+POST-HOC EXPLORATORY,placebo entries with y < 0,9.0,,,82.0,
+CHECK,eps2 spectra present in JARVIS file on disk,0.0,,,,"fields: dfpt_piezo_max_dielectric; dfpt_piezo_max_dielectric_electronic; dfpt_piezo_max_dielectric_ionic; epsx; epsy; epsz; mepsx; mepsy; mepsz; raw_files archives: {""OPT-LOPTICS"": 32849, ""OPT-Bandst"": 34555, ""DFT-SCF"": 33473, ""FD-ELAST"": 14786, ""DFPT"": 4939, ""TBMBJ"": 16000, ""WANN"": 1394}"

@@ -1,0 +1,15 @@
+{
+  "primary_run": "results/raw/run_20261201T022312Z",
+  "primary_note": "v1.2: same protocol and code as v1.1 plus bug fixes A-25 (p_L re-estimated in the H5 joint bootstrap for the ratio CI) and A-26 (plasma constant 37.132766 from CODATA instead of 37.1324); all decisions unchanged",
+  "v1_0_literal_run": "results/raw/run_20261201T022312Z_v1_0_literal",
+  "exploratory_experimental": "results/raw/exploratory_experimental_20261201T022427Z",
+  "pilot": "results/raw/pilot_20261130T220211Z",
+  "exploratory_h2_h5": "results/raw/exploratory_h2_h5_20261201T022516Z",
+  "superseded_v1_1": {
+    "primary_run": "results/raw/run_20261130T220733Z",
+    "v1_0_literal_run": "results/raw/run_20261130T220055Z",
+    "exploratory_experimental": "results/raw/exploratory_experimental_20261130T221103Z",
+    "exploratory_h2_h5": "results/raw/exploratory_h2_h5_20261130T222329Z"
+  },
+  "superseded_v1_1_note": "v1.1 folders kept unchanged; superseded on 2026-12-01 by v1.2 reruns after bug fixes A-25 (H5 ratio CI) and A-26 (plasma constant)"
+}

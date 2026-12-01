@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# Large raw inputs: restore with `sh scripts/fetch_data.sh` (~61 MB, SHA-256 verified).
+# The 37 KB Matbench file and data/raw/README.md are tracked.
+data/raw/jarvis_dft3d/
+data/raw/refractiveindex_info/
+data/raw/sciglass_probe/
+data/interim/
+
+# Run folders and logs created by local reruns. The published folders are tracked explicitly.
+results/raw/*
+!results/raw/run_20261201T022312Z/
+!results/raw/run_20261201T022312Z_v1_0_literal/
+!results/raw/exploratory_experimental_20261201T022427Z/
+!results/raw/exploratory_h2_h5_20261201T022516Z/
+!results/raw/posthoc_v1_2_20261201T022747Z/
+!results/raw/verify_20261201T022701Z/
+!results/raw/pilot_20261130T220211Z/
+results/raw/*/*.failed_*
+logs/*
+!logs/run_20261201T022312Z.log
+!logs/run_20261201T022312Z_v1_0_literal.log

@@ -1,0 +1,193 @@
+[2026-12-01T02:23:12Z] run dir <temporary copy of the project>/results/raw/run_20261201T022312Z
+[2026-12-01T02:23:12Z] start 00_checksums
+[2026-12-01T02:23:12Z] checksums OK; freeze hash check:
+RESEARCH_FREEZE.md: OK
+SCIENTIFIC_FRAMEWORK.md: OK
+MATHEMATICAL_FORMULATION.md: OK
+STUDY_DESIGN.md: OK
+EXPERIMENT_PROTOCOL.md: OK
+STATISTICAL_ANALYSIS_PLAN.md: OK
+VALIDATION_PROTOCOL.md: OK
+DATASET_SELECTION.md: OK
+DATA_DICTIONARY.md: OK
+ETHICS_AND_DATA_GOVERNANCE.md: OK
+DATA_ACCESS_AUDIT.md: OK
+[2026-12-01T02:23:12Z] done 00_checksums in 0.1s
+[2026-12-01T02:23:12Z] start 01_build
+[2026-12-01T02:23:18Z] inclusion flow:
+                                            step  n_remaining                                                                               note
+                       all JARVIS-DFT 3D entries        93902                                                                                   
+          I1 paired OPT+MBJ gaps and eps tensors        18504                                                                                   
+I2 dimensionality in {3D-bulk, intercalated ion}        16091                                                                                   
+            I3 non-magnetic |magmom_outcar|<0.05        13280                                                                                   
+                     I4 no f-block, no noble gas        10704                                                                                   
+                               I5 Eg_O >= 0.1 eV         4763                                                                                   
+                             I6 Delta >= 0.05 eV         4560 excluded at this step: Delta<0: 119; 0<=Delta<0.05 (placebo pool before I7/I8): 84
+                I7 1 < every eps component < 100         4545                                                                                   
+                      I8 all elements in Table 1         4468                                                                                   
+[2026-12-01T02:23:18Z] populations: {"P_all": {"n": 4468, "n_formulas": 3240}, "P_L": {"n": 861, "n_formulas": 463}, "P_F": {"n": 2228, "n_formulas": 1728}, "P_TM": {"n": 1085, "n_formulas": 827}, "P_placebo": {"n": 82, "n_formulas": 80}, "P_ICSD": {"n": 2402, "n_formulas": 1942}, "P_DFPT": {"n": 1586, "n_formulas": 1231}, "P_all_S3": {"n": 5015, "n_formulas": 3556}, "P_L_S3": {"n": 933, "n_formulas": 486}, "Delta_negative_after_I5": 119}
+[2026-12-01T02:23:18Z] done 01_build in 5.6s
+[2026-12-01T02:23:18Z] start 02_controls_calibration
+[2026-12-01T02:23:24Z] PC1 done in 7s:
+ p_true  mean_p_hat  sd_p_hat  coverage  mean_ci_width      bias  pass
+      1    0.991330  0.009252     0.838       0.036515 -0.008670 False
+      2    1.982531  0.018321     0.810       0.066142 -0.017469 False
+      3    2.971747  0.026973     0.812       0.098848 -0.028253 False
+[2026-12-01T02:23:26Z] PC2 done in 1s; bands {'L1': [0.9652212532491088, 1.3279898791042561], 'L2': [2.0304425064982174, 2.555979758208512], 'L3': [3.095663759747326, 3.7839696373127683]}; identical to frozen file: True
+[2026-12-01T02:23:26Z] done 02_controls_calibration in 7.8s
+[2026-12-01T02:23:26Z] start 03_nc2_nc3
+[2026-12-01T02:23:26Z] NC2 {'n': 82, 'n_formulas': 80, 'median_abs_y': 0.11011330710986814, 'ci_lo': 0.08168617595910713, 'ci_hi': 0.12094331794706714, 'median_y': 0.09105020992340163, 'pass': False}
+NC3 {'n': 4088, 'share_y_pos': 0.987279843444227, 'pass': True}
+[2026-12-01T02:23:26Z] done 03_nc2_nc3 in 0.1s
+[2026-12-01T02:23:26Z] start 04_h1
+[2026-12-01T02:23:26Z] H1: {"analysis": "H1_P_L", "n": 861, "n_formulas": 463, "p_hat": 2.521623020818378, "ci_lo": 2.4109449652057084, "ci_hi": 2.644055757524907, "boot_se": 0.0600407455016008, "decision": "inconclusive (CI overlaps the L2 band edge)", "band_relation": {"L1": "above", "L2": "overlaps", "L3": "below"}, "with_intercept_a": 0.08774253826090252, "with_intercept_slope": 1.9800620813286545, "intercept_flag_abs_gt_0.02": true, "r2_uncentred": 0.886565063802679, "spearman_resid_vs_u": -0.34167897026847804, "spearman_resid_vs_EgO_over_EP": -0.3544458571863967, "n_cooks_gt_4_over_n": 62, "theil_sen_origin": 2.7021625877228415, "huber_origin": 2.54125045957295}
+[2026-12-01T02:23:26Z] done 04_h1 in 0.1s
+[2026-12-01T02:23:26Z] start 05_h2_h3_h4
+[2026-12-01T02:23:39Z] H2-H4: {"point": {"beta_W": -0.56889959004827, "beta_B": -0.92568198952606, "alpha_B": 2.090631607867735, "delta": 0.35678239947779, "rho_r_b": 0.017101127668719924, "rho_r_lnwp": 0.041251366071831996, "p_L": 2.521623020818378, "p_FA": 2.7291703348554353, "p_FB": 3.764527054167761, "d_L_minus_FA": -0.20754731403705717, "d_FB_minus_L": 1.242904033349383, "penn_2b_lnwp": 0.27767943450075927, "penn_minus2b_lnEP": -1.2033614240268193}, "decision_H2": "supported (CI excludes 0 and |delta| >= 0.15)", "decision_H3": "rejected (95% CI lower bound > -0.1)", "decision_H4": "rejected (a bracket-difference CI includes values <= 0)"}
+[2026-12-01T02:23:39Z] done 05_h2_h3_h4 in 13.2s
+[2026-12-01T02:23:39Z] start 06_experimental_h5
+[2026-12-01T02:23:39Z] experimental arm implementation: v1.0 literal
+[2026-12-01T02:24:02Z] experimental flow: {"implementation": "v1.0", "pages_main_shelf": 1158, "flag_data_path_mismatch": 14, "flag_computed_divider": 3, "excl_divider": 371, "excl_page_text": 302, "excl_temperature": 281, "excl_carbon_not_diamond": 25, "excl_no_formula": 4, "match_status": {"formula_not_in_P_all": 264, "matched": 230, "keyword_spg_not_in_P_all": 3}, "extract_status": {"ok": 115, "reject_r2": 59, "window_too_narrow": 53, "formula6_gas": 1, "reject_b_le_0": 1, "no_n_data": 1}, "unit_status": {"ok": 73, "window_too_narrow": 39, "reject_r2": 21, "component_failed:reject_r2": 19, "component_failed:window_too_narrow": 6, "unpaired_anisotropic": 2, "formula6_gas": 1, "no_n_data": 1, "reject_b_le_0": 1}, "materials": 51, "formulas": 51, "with_V1_gap": 16}
+[2026-12-01T02:24:02Z] H5: {"point": {"p_all": 2.638218669429961, "p_exp_V2": 1.6400706704789598, "p_exp_V1": 1.2589433598413549, "p_eff_MBJ_on_Pexp": 1.9685515211978655, "diff_V2": 0.9981479989510011, "diff_V1": 1.3792753095886061, "ratio_pL_over_pexpV2": 1.5375087587426786}, "ci95": {"p_all": [2.5758372303784687, 2.703396619985456], "p_exp_V2": [1.3601438737537164, 1.92492953270219], "p_exp_V1": [1.0182551220011185, 1.6238955985925276], "p_eff_MBJ_on_Pexp": [1.7215148476105435, 2.2335484777756833], "diff_V2": [0.7189356728007807, 1.2803885545681881], "diff_V1": [1.0014361157768725, 1.6258053911936166], "ratio_pL_over_pexpV2": [1.2987439246664267, 1.863079456147538]}, "decision_H5": "not supported (difference > 0 but p_exp CI lies above the L1 band)"}
+[2026-12-01T02:24:02Z] baselines:
+      baseline  n  MdARE_pct     ci_lo     ci_hi  diff_vs_B2_pp  diff_ci_lo  diff_ci_hi
+    B1_raw_OPT 51  12.010525 10.744727 13.622550       8.193390    6.638313   10.074726
+    B2_raw_MBJ 51   3.817136  2.906334  5.032168       0.000000    0.000000    0.000000
+B3_OPT_penn_pL 51   6.820127  5.641374  7.960275       3.002991    1.708159    4.646581
+B4_OPT_penn_p2 51   5.029399  3.607024  6.399518       1.212263   -0.314093    2.604988
+B5_OPT_penn_p1 51   6.024253  4.978506  7.469999       2.207117    0.858481    3.929829
+  B6_Moss_95eV 51  13.435164  8.264097 16.737858       9.618028    4.341301   13.530220
+[2026-12-01T02:24:02Z] done 06_experimental_h5 in 22.9s
+[2026-12-01T02:24:02Z] start 07_nc1_sensitivity
+[2026-12-01T02:24:02Z] NC1:
+population    n  n_strata   real_p  real_R2  perm_R2_q99  perm_R2_median  perm_p_median  perm_p_q01  perm_p_q99  mean_dropped_pairs  pass
+       P_L  861        60 2.521623 0.886565     0.558296        0.533479       2.935946    2.857696    3.017939                 0.0  True
+     P_all 4468        69 2.638219 0.746543     0.505958        0.495153       3.265595    3.217635    3.317485                 0.0  True
+[2026-12-01T02:24:23Z] sensitivity:
+                          analysis     n    p_hat    ci_lo    ci_hi L2_relation
+                          main_P_L   861 2.521623 2.406027 2.640834    overlaps
+                        main_P_all  4468 2.638219 2.575540 2.703369       above
+              S1_per_component_P_L  2583 2.520322 2.406897 2.640389    overlaps
+            S1_per_component_P_all 13404 2.648433 2.582174 2.714395       above
+          S2_drop_intercalated_P_L   244 3.030746 2.864478 3.169734       above
+        S2_drop_intercalated_P_all  1560 3.108214 2.980109 3.264916       above
+                 S3_add_2Dbulk_P_L   933 2.549680 2.432197 2.666378    overlaps
+               S3_add_2Dbulk_P_all  5015 2.657138 2.597516 2.721132       above
+                       S4_ICSD_P_L   484 2.457408 2.299764 2.614864    overlaps
+                     S4_ICSD_P_all  2402 2.617735 2.529539 2.711908    overlaps
+            S5_one_per_formula_P_L   463 2.516772 2.398145 2.640014    overlaps
+          S5_one_per_formula_P_all  3240 2.673276 2.606454 2.743159       above
+               S6_Delta_ge_0.2_P_L   849 2.521766 2.408093 2.642030    overlaps
+               S6_Delta_ge_0.5_P_L   792 2.516232 2.399846 2.636790    overlaps
+                 S6_EgO_ge_0.5_P_L   825 2.504068 2.376192 2.632504    overlaps
+                 S6_EgO_ge_1.0_P_L   784 2.481957 2.355645 2.607499    overlaps
+             S6_Delta_ge_0.2_P_all  4267 2.631264 2.568775 2.697598       above
+             S6_Delta_ge_0.5_P_all  3531 2.593892 2.529158 2.663576    overlaps
+               S6_EgO_ge_0.5_P_all  4073 2.580449 2.518127 2.646719    overlaps
+               S6_EgO_ge_1.0_P_all  3514 2.556722 2.485247 2.628897    overlaps
+            S7_DFPT_subset_IPA_P_L   333 2.415823 2.226951 2.609781    overlaps
+               S7_EP_from_DFPT_P_L   333 2.455417 2.267572 2.645171    overlaps
+  S7_covariate_lnDFPT_over_IPA_P_L   333 2.443227 2.249251 2.637278    overlaps
+          S7_DFPT_subset_IPA_P_all  1586 2.457667 2.362726 2.549845      inside
+             S7_EP_from_DFPT_P_all  1586 2.082408 1.755762 2.419313    overlaps
+S7_covariate_lnDFPT_over_IPA_P_all  1586 2.444721 2.352164 2.534900      inside
+                   S8_TheilSen_P_L   861 2.702163 2.575977 2.834817       above
+                      S8_Huber_P_L   861 2.541250 2.435026 2.644440    overlaps
+                 S8_TheilSen_P_all  4468 2.970853 2.897073 3.029055       above
+                    S8_Huber_P_all  4468 2.601610 2.551227 2.653914    overlaps
+                  S9_drop_K_Ca_P_L   586 2.843147 2.715244 2.965197       above
+                 S10_eps_le_20_P_L   856 2.519283 2.402388 2.637735    overlaps
+               S10_eps_le_20_P_all  4349 2.621549 2.559515 2.686986       above
+    S11_leave_out_chalcogenide_P_L   805 2.570169 2.449202 2.687748    overlaps
+        S11_leave_out_fluoride_P_L   799 2.486356 2.367338 2.609620    overlaps
+     S11_leave_out_mixed_anion_P_L   726 2.460597 2.344506 2.585987    overlaps
+           S11_leave_out_other_P_L   708 2.606347 2.469450 2.747929    overlaps
+    S11_leave_out_other_halide_P_L   844 2.541706 2.419554 2.665306    overlaps
+           S11_leave_out_oxide_P_L   596 2.449193 2.336060 2.573810    overlaps
+        S11_leave_out_pnictide_P_L   688 2.527381 2.391585 2.664583    overlaps
+  S11_leave_out_chalcogenide_P_all  3794 2.725722 2.656530 2.795567       above
+      S11_leave_out_fluoride_P_all  4122 2.585061 2.521239 2.651362    overlaps
+   S11_leave_out_mixed_anion_P_all  3690 2.579578 2.513865 2.652497    overlaps
+         S11_leave_out_other_P_all  3807 2.646238 2.579312 2.717123       above
+  S11_leave_out_other_halide_P_all  4167 2.690904 2.625667 2.754358       above
+         S11_leave_out_oxide_P_all  3310 2.575104 2.504282 2.644301    overlaps
+      S11_leave_out_pnictide_P_all  3918 2.667502 2.597725 2.741771       above
+            S13_with_intercept_P_L   861 1.980062 1.635865 2.333160    overlaps
+          S13_with_intercept_P_all  4468 1.725806 1.524746 1.925801       below
+        V_H1_without_Pexp_jids_P_L   854 2.528646 2.410299 2.650940    overlaps
+         V_without_Pexp_jids_P_all  4417 2.651577 2.586955 2.718483       above
+                         desc_P_TM  1085 3.032691 2.866624 3.208289       above
+                    desc_P_F_convA  2228 2.729170 2.640147 2.820507       above
+                    desc_P_F_convB  2228 3.764527 3.649571 3.892638       above
+    desc_family_chalcogenide_P_all   674 2.317488 2.186053 2.487931      inside
+        desc_family_fluoride_P_all   346 3.477986 3.318224 3.650606       above
+     desc_family_mixed_anion_P_all   778 2.931740 2.782910 3.083506       above
+           desc_family_other_P_all   661 2.590424 2.466316 2.746426    overlaps
+    desc_family_other_halide_P_all   301 1.931648 1.792397 2.096083    overlaps
+           desc_family_oxide_P_all  1158 2.895448 2.734762 3.064193       above
+        desc_family_pnictide_P_all   550 2.471650 2.375788 2.574132    overlaps
+[2026-12-01T02:24:27Z] S12:
+                       analysis    n    p_hat    ci_lo    ci_hi
+  S12_quintile1_EgO_over_EP_P_L  173 2.936337 2.670901 3.242283
+  S12_quintile2_EgO_over_EP_P_L  172 2.627657 2.339039 2.889036
+  S12_quintile3_EgO_over_EP_P_L  172 2.700596 2.567603 2.826201
+  S12_quintile4_EgO_over_EP_P_L  172 2.503663 2.372403 2.660799
+  S12_quintile5_EgO_over_EP_P_L  172 2.045237 1.929723 2.156570
+S12_quintile1_EgO_over_EP_P_all  894 3.136664 2.978662 3.331628
+S12_quintile2_EgO_over_EP_P_all  893 2.885730 2.758511 3.004938
+S12_quintile3_EgO_over_EP_P_all  894 2.655143 2.528678 2.792387
+S12_quintile4_EgO_over_EP_P_all  893 2.649353 2.515332 2.772998
+S12_quintile5_EgO_over_EP_P_all  894 2.013746 1.949238 2.081095
+  S12_family_chalcogenide_P_all  674 2.317488 2.181392 2.480117
+      S12_family_fluoride_P_all  346 3.477986 3.317913 3.649814
+   S12_family_mixed_anion_P_all  778 2.931740 2.778520 3.078850
+         S12_family_other_P_all  661 2.590424 2.464164 2.742472
+  S12_family_other_halide_P_all  301 1.931648 1.784670 2.105286
+         S12_family_oxide_P_all 1158 2.895448 2.729641 3.067818
+      S12_family_pnictide_P_all  550 2.471650 2.379111 2.577004
+           S12_crys_cubic_P_all  862 2.620954 2.461316 2.813479
+       S12_crys_hexagonal_P_all  288 2.472993 2.332489 2.626736
+      S12_crys_monoclinic_P_all  805 2.867413 2.748462 2.990273
+    S12_crys_orthorhombic_P_all  822 2.649435 2.546082 2.762953
+      S12_crys_tetragonal_P_all  869 2.505653 2.418333 2.597488
+       S12_crys_triclinic_P_all  194 2.961563 2.676071 3.270263
+        S12_crys_trigonal_P_all  628 2.580926 2.427434 2.722196
+{'P_L': {'Q5_minus_Q1': -0.8910996646870939, 'ci': (-1.2286063934466145, -0.6020879454143382)}, 'P_all': {'Q5_minus_Q1': -1.1229184111066561, 'ci': (-1.3145338362704002, -0.9521935853113594)}}
+[2026-12-01T02:24:27Z] done 07_nc1_sensitivity in 24.6s
+[2026-12-01T02:24:27Z] start 08_summary
+[2026-12-01T02:24:27Z] decisions: {
+ "H1": {
+  "decision": "inconclusive (CI overlaps the L2 band edge)",
+  "p_hat": 2.521623020818378,
+  "ci": [
+   2.4109449652057084,
+   2.644055757524907
+  ]
+ },
+ "raw_p": {
+  "H2": 0.0004998750312421895,
+  "H3": 0.8037990502374407,
+  "H4": 0.9960009997500625,
+  "H5": 0.00024993751562109475
+ },
+ "holm_p": {
+  "H5": 0.000999750062484379,
+  "H2": 0.0014996250937265685,
+  "H3": 1.0,
+  "H4": 1.0
+ },
+ "rule_decisions": {
+  "H2": "supported (CI excludes 0 and |delta| >= 0.15)",
+  "H3": "rejected (95% CI lower bound > -0.1)",
+  "H4": "rejected (a bracket-difference CI includes values <= 0)",
+  "H5": "not supported (difference > 0 but p_exp CI lies above the L1 band)"
+ },
+ "final_decisions": {
+  "H2": "supported (CI excludes 0 and |delta| >= 0.15)",
+  "H3": "rejected (95% CI lower bound > -0.1)",
+  "H4": "rejected (a bracket-difference CI includes values <= 0)",
+  "H5": "not supported (difference > 0 but p_exp CI lies above the L1 band)"
+ },
+ "timestamp": "2026-12-01T02:24:27Z"
+}
+[2026-12-01T02:24:27Z] done 08_summary in 0.0s

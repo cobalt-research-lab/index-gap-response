@@ -1,0 +1,17 @@
+{
+ "plasma_constant_frozen": 37.1324,
+ "plasma_constant_CODATA2022": 37.13276575040654,
+ "B": 2000,
+ "seed": 424242,
+ "generator": "MT19937",
+ "family_counts_P_all": {
+  "oxide": 1158,
+  "mixed_anion": 778,
+  "chalcogenide": 674,
+  "other": 661,
+  "pnictide": 550,
+  "fluoride": 346,
+  "other_halide": 301
+ },
+ "run_compared": "results/raw/run_20261201T022312Z"
+}

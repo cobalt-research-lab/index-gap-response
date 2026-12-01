@@ -1,0 +1,44 @@
+{
+  "protocol_version": "v1.0 (frozen 2026-11-30T21:45:18Z)",
+  "seed": 20261130,
+  "n_boot": 4000,
+  "n_perm": 1000,
+  "pc1": {
+    "replicates": 500,
+    "n": 861,
+    "n_clusters": 300,
+    "boot": 500
+  },
+  "pc2": {
+    "n_spectra": 2000,
+    "grid_max_eV": 60.0,
+    "grid_points": 6000,
+    "deltas_eV": [
+      0.3,
+      1.0,
+      2.0
+    ]
+  },
+  "inputs": {
+    "jarvis": {
+      "path": "data/raw/jarvis_dft3d/jdft_3d-9-24-2025.json.zip",
+      "sha256": "f9e0a3309f0000d5de1ec9e49c93963109ea45e63f451103f8f6595d2eabf7f5"
+    },
+    "rii": {
+      "path": "data/raw/refractiveindex_info/rii-db-e6d15e364f70de1cad8a96a20f75689f2fba8b21.tar.gz",
+      "sha256": "fcfe11b5e12a7e6a9c82566027c6e4cc2b8011c1c06cf66959f8b4c5154b5c3d"
+    },
+    "matbench": {
+      "path": "data/raw/matbench_expt_gap/matbench_expt_gap.json.gz",
+      "sha256": "783e7d1461eb83b00b2f2942da4b95fda5e58a0d1ae26b581c24cf8a82ca75b2"
+    }
+  },
+  "outputs": {
+    "raw_root": "results/raw",
+    "tables": "results/tables",
+    "figure_source_data": "results/figure_source_data",
+    "figures": "results/figures"
+  },
+  "rii_integrity_fixes_v1_1": true,
+  "_note_rii_integrity_fixes_v1_1": "false reproduces run_20261130T220055Z (v1.0 literal experimental arm); true = AMENDMENTS A-18..A-20"
+}

@@ -1,0 +1,85 @@
+{
+ "valence_table": {
+  "n_elements_text": 64,
+  "n_elements_code": 64,
+  "differences": {},
+  "filled_d_text_equals_code": true,
+  "convB_is_A_plus_10": true
+ },
+ "plasma_constant": {
+  "code": 37.132766,
+  "CODATA2022": 37.13276575040654,
+  "rel_diff": -6.721650014362979e-09,
+  "Si_code": 16.596350026310187,
+  "Si_CODATA": 16.596349914755333
+ },
+ "per_entry": {
+  "n_merged": 4468,
+  "formula_equal": 4468,
+  "family_equal": 4468,
+  "max_abs_diff_E_P": 1.8791325473443976e-07,
+  "max_abs_diff_u": 4.782728435515082e-09,
+  "max_abs_diff_y": 0.0,
+  "max_abs_diff_u_B": 4.102027717500789e-09
+ },
+ "pvalues_holm_ok": true,
+ "holm_reported": {
+  "H5": 0.000999750062484379,
+  "H2": 0.0014996250937265685,
+  "H3": 1.0,
+  "H4": 1.0
+ },
+ "min_attainable_p_B4000": 0.00024993751562109475,
+ "wdd_single_oscillator": {
+  "eps_true": 4.333333333333334,
+  "eps_fit": 4.333333333333335,
+  "r2": 1.0
+ },
+ "h5_ratio_ci": {
+  "fixed_pL_as_pipeline": [
+   1.2776034161631293,
+   1.723871075088681
+  ],
+  "pL_resampled": [
+   1.2661852135044562,
+   1.7297328676552408
+  ],
+  "point": 1.4782454082352665,
+  "n_resamples_V1_lt3_dropped": 0
+ },
+ "thin_matches_within_only": {
+  "n_pages": 0,
+  "n_pages_not_excluded_otherwise": 0,
+  "pages": []
+ },
+ "conditions_temperature_typos": [
+  [
+   "main/CO2/n2/Mareev.yml",
+   [
+    "temperatute"
+   ],
+   [
+    306.65
+   ]
+  ],
+  [
+   "main/KNbO3/nk/Umemura-alpha.yml",
+   [
+    "temerature"
+   ],
+   [
+    295
+   ]
+  ],
+  [
+   "main/Xe/n2/Mareev.yml",
+   [
+    "temperatute"
+   ],
+   [
+    297
+   ]
+  ]
+ ],
+ "greek_suffix_pages_main_shelf": 66
+}

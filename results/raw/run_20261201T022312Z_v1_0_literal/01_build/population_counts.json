@@ -1,0 +1,39 @@
+{
+  "P_all": {
+    "n": 4468,
+    "n_formulas": 3240
+  },
+  "P_L": {
+    "n": 861,
+    "n_formulas": 463
+  },
+  "P_F": {
+    "n": 2228,
+    "n_formulas": 1728
+  },
+  "P_TM": {
+    "n": 1085,
+    "n_formulas": 827
+  },
+  "P_placebo": {
+    "n": 82,
+    "n_formulas": 80
+  },
+  "P_ICSD": {
+    "n": 2402,
+    "n_formulas": 1942
+  },
+  "P_DFPT": {
+    "n": 1586,
+    "n_formulas": 1231
+  },
+  "P_all_S3": {
+    "n": 5015,
+    "n_formulas": 3556
+  },
+  "P_L_S3": {
+    "n": 933,
+    "n_formulas": 486
+  },
+  "Delta_negative_after_I5": 119
+}

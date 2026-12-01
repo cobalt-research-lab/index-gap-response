@@ -1,0 +1,24 @@
+{
+  "analysis": "H1_P_L",
+  "n": 861,
+  "n_formulas": 463,
+  "p_hat": 2.521623020818378,
+  "ci_lo": 2.4109449652057084,
+  "ci_hi": 2.644055757524907,
+  "boot_se": 0.0600407455016008,
+  "decision": "inconclusive (CI overlaps the L2 band edge)",
+  "band_relation": {
+    "L1": "above",
+    "L2": "overlaps",
+    "L3": "below"
+  },
+  "with_intercept_a": 0.08774253826090252,
+  "with_intercept_slope": 1.9800620813286545,
+  "intercept_flag_abs_gt_0.02": true,
+  "r2_uncentred": 0.886565063802679,
+  "spearman_resid_vs_u": -0.34167897026847804,
+  "spearman_resid_vs_EgO_over_EP": -0.3544458571863967,
+  "n_cooks_gt_4_over_n": 62,
+  "theil_sen_origin": 2.7021625877228415,
+  "huber_origin": 2.54125045957295
+}

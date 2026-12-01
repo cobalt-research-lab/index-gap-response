@@ -1,0 +1,6 @@
+# Python 3.13 (tested with 3.13.5). Direct imports of src/, scripts/ and tests/ only; versions as used for the published run.
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+matplotlib==3.11.2
+PyYAML==6.0.4

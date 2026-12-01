@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-12-01T02:23:12Z",
+  "inputs": {
+    "jarvis": {
+      "path": "data/raw/jarvis_dft3d/jdft_3d-9-24-2025.json.zip",
+      "expected": "f9e0a3309f0000d5de1ec9e49c93963109ea45e63f451103f8f6595d2eabf7f5",
+      "observed": "f9e0a3309f0000d5de1ec9e49c93963109ea45e63f451103f8f6595d2eabf7f5",
+      "match": true
+    },
+    "rii": {
+      "path": "data/raw/refractiveindex_info/rii-db-e6d15e364f70de1cad8a96a20f75689f2fba8b21.tar.gz",
+      "expected": "fcfe11b5e12a7e6a9c82566027c6e4cc2b8011c1c06cf66959f8b4c5154b5c3d",
+      "observed": "fcfe11b5e12a7e6a9c82566027c6e4cc2b8011c1c06cf66959f8b4c5154b5c3d",
+      "match": true
+    },
+    "matbench": {
+      "path": "data/raw/matbench_expt_gap/matbench_expt_gap.json.gz",
+      "expected": "783e7d1461eb83b00b2f2942da4b95fda5e58a0d1ae26b581c24cf8a82ca75b2",
+      "observed": "783e7d1461eb83b00b2f2942da4b95fda5e58a0d1ae26b581c24cf8a82ca75b2",
+      "match": true
+    }
+  },
+  "environment": {
+    "python": "3.13.5 (main, Jun 11 2025, 15:36:57) [Clang 17.0.0 (clang-1700.0.13.3)]",
+    "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "processor": "arm",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "pyyaml": "6.0.4",
+    "seed": 20261130,
+    "n_boot": 4000
+  }
+}

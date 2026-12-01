@@ -1,0 +1,15 @@
+sha256 jdft_3d-9-24-2025.json.zip OK
+sha256 rii-db-e6d15e364f70de1cad8a96a20f75689f2fba8b21.tar.gz OK
+sha256 matbench_expt_gap.json.gz OK
+plasma constant: frozen 37.1324, CODATA 37.132766, rel. diff 9.850e-06
+JARVIS parsed: 93902 entries in 5s
+inclusion flow: [('all entries', 93902), ('I1', 18504), ('I2', 16091), ('I3', 13280), ('I4', 10704), ('I5', 4763), ('I6', 4560), ('I7', 4545), ('I8', 4468)] | Delta<0 at I6: 119 | 0<=Delta<0.05 at I6: 84
+P_all family counts (independent): {'oxide': 1158, 'mixed_anion': 778, 'chalcogenide': 674, 'other': 661, 'pnictide': 550, 'fluoride': 346, 'other_halide': 301}
+main-shelf pages: 1158
+[] page status: {'divider': 371, 'formula_not_in_P_all': 260, 'matched': 225, 'temperature': 163, 'page_text': 104, 'carbon_not_diamond': 19, 'v11_data_path_mismatch': 6, 'book_not_formula': 4, 'keyword_spg_absent': 3, 'v11_computed_divider': 3}
+[] extraction status: {'ok': 110, 'r2': 59, 'window': 53, 'gas_formula': 1, 'b_le_0': 1, 'no_n': 1}
+main-shelf pages: 1158
+[_literal_suffixes] page status: {'divider': 371, 'formula_not_in_P_all': 260, 'matched': 225, 'temperature': 163, 'page_text': 104, 'carbon_not_diamond': 19, 'v11_data_path_mismatch': 6, 'book_not_formula': 4, 'keyword_spg_absent': 3, 'v11_computed_divider': 3}
+[_literal_suffixes] extraction status: {'ok': 110, 'r2': 59, 'window': 53, 'gas_formula': 1, 'b_le_0': 1, 'no_n': 1}
+experimental arm done in 33s
+wrote results/raw/verify_20261201T022701Z

@@ -1,0 +1,10 @@
+step,n_remaining,note
+all JARVIS-DFT 3D entries,93902,
+I1 paired OPT+MBJ gaps and eps tensors,18504,
+"I2 dimensionality in {3D-bulk, intercalated ion}",16091,
+I3 non-magnetic |magmom_outcar|<0.05,13280,
+"I4 no f-block, no noble gas",10704,
+I5 Eg_O >= 0.1 eV,4763,
+I6 Delta >= 0.05 eV,4560,excluded at this step: Delta<0: 119; 0<=Delta<0.05 (placebo pool before I7/I8): 84
+I7 1 < every eps component < 100,4545,
+I8 all elements in Table 1,4468,

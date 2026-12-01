@@ -1,0 +1,91 @@
+{
+  "point": {
+    "p_all": 2.638218669429961,
+    "p_exp_V2": 1.6400706704789598,
+    "p_exp_V1": 1.2589433598413549,
+    "p_eff_MBJ_on_Pexp": 1.9685515211978655,
+    "diff_V2": 0.9981479989510011,
+    "diff_V1": 1.3792753095886061,
+    "ratio_pL_over_pexpV2": 1.5375087587426786
+  },
+  "n_exp": 51,
+  "n_formulas_exp": 51,
+  "n_V1": 16,
+  "n_formulas_V1": 16,
+  "ci95": {
+    "p_all": [
+      2.5758372303784687,
+      2.703396619985456
+    ],
+    "p_exp_V2": [
+      1.3601438737537164,
+      1.92492953270219
+    ],
+    "p_exp_V1": [
+      1.0182551220011185,
+      1.6238955985925276
+    ],
+    "p_eff_MBJ_on_Pexp": [
+      1.7215148476105435,
+      2.2335484777756833
+    ],
+    "diff_V2": [
+      0.7189356728007807,
+      1.2803885545681881
+    ],
+    "diff_V1": [
+      1.0014361157768725,
+      1.6258053911936166
+    ],
+    "ratio_pL_over_pexpV2": [
+      1.2987439246664267,
+      1.863079456147538
+    ]
+  },
+  "p_H5_one_sided": 0.00024993751562109475,
+  "p_H5_V1_one_sided": 0.00024993751562109475,
+  "band_relation_p_exp_V2": {
+    "L1": "above",
+    "L2": "below",
+    "L3": "below"
+  },
+  "decision_H5": "not supported (difference > 0 but p_exp CI lies above the L1 band)",
+  "flow": {
+    "implementation": "v1.0",
+    "pages_main_shelf": 1158,
+    "flag_data_path_mismatch": 14,
+    "flag_computed_divider": 3,
+    "excl_divider": 371,
+    "excl_page_text": 302,
+    "excl_temperature": 281,
+    "excl_carbon_not_diamond": 25,
+    "excl_no_formula": 4,
+    "match_status": {
+      "formula_not_in_P_all": 264,
+      "matched": 230,
+      "keyword_spg_not_in_P_all": 3
+    },
+    "extract_status": {
+      "ok": 115,
+      "reject_r2": 59,
+      "window_too_narrow": 53,
+      "formula6_gas": 1,
+      "reject_b_le_0": 1,
+      "no_n_data": 1
+    },
+    "unit_status": {
+      "ok": 73,
+      "window_too_narrow": 39,
+      "reject_r2": 21,
+      "component_failed:reject_r2": 19,
+      "component_failed:window_too_narrow": 6,
+      "unpaired_anisotropic": 2,
+      "formula6_gas": 1,
+      "no_n_data": 1,
+      "reject_b_le_0": 1
+    },
+    "materials": 51,
+    "formulas": 51,
+    "with_V1_gap": 16
+  }
+}

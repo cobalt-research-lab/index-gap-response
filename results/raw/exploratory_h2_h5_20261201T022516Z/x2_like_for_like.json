@@ -1,0 +1,11 @@
+{
+ "label": "POST-HOC EXPLORATORY",
+ "estimate": 0.2528164809171427,
+ "ci95": [
+  0.09599011006794937,
+  0.39318255143422975
+ ],
+ "share_draws_le_0": 0.00275,
+ "n": 49,
+ "source": "06_experimental_h5/h5_bootstrap_draws.csv.gz (same 4,000 joint draws as H5)"
+}

@@ -1,0 +1,35 @@
+{
+  "H1": {
+    "decision": "inconclusive (CI overlaps the L2 band edge)",
+    "p_hat": 2.521623020818378,
+    "ci": [
+      2.4109449652057084,
+      2.644055757524907
+    ]
+  },
+  "raw_p": {
+    "H2": 0.0004998750312421895,
+    "H3": 0.8037990502374407,
+    "H4": 0.9960009997500625,
+    "H5": 0.00024993751562109475
+  },
+  "holm_p": {
+    "H5": 0.000999750062484379,
+    "H2": 0.0014996250937265685,
+    "H3": 1.0,
+    "H4": 1.0
+  },
+  "rule_decisions": {
+    "H2": "supported (CI excludes 0 and |delta| >= 0.15)",
+    "H3": "rejected (95% CI lower bound > -0.1)",
+    "H4": "rejected (a bracket-difference CI includes values <= 0)",
+    "H5": "not supported (difference > 0 but p_exp CI lies above the L1 band)"
+  },
+  "final_decisions": {
+    "H2": "supported (CI excludes 0 and |delta| >= 0.15)",
+    "H3": "rejected (95% CI lower bound > -0.1)",
+    "H4": "rejected (a bracket-difference CI includes values <= 0)",
+    "H5": "not supported (difference > 0 but p_exp CI lies above the L1 band)"
+  },
+  "timestamp": "2026-12-01T02:24:26Z"
+}

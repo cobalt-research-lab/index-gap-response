@@ -1,0 +1,70 @@
+cff-version: 1.2.0
+message: "If you use this software or its derived data, please cite the paper below and this repository."
+type: software
+title: "index-gap-response: code and data for 'Within-crystal and cross-material contributions to the computed refractive index–band gap trade-off'"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/cobalt-research-lab/index-gap-response"
+abstract: >-
+  Analysis code (Python package pennresp and scripts), frozen study protocol, amendments, run outputs and derived
+  data for a study of how the computed electronic permittivity of inorganic crystals responds to a band-gap change
+  at fixed structure (paired OptB88vdW and TB-mBJ calculations in JARVIS-DFT), how this within-crystal response
+  compares with the cross-material refractive index–band gap (Moss-type) trade-off, and how it transfers to
+  measured refractive indices.
+keywords:
+  - refractive index
+  - band gap
+  - electronic permittivity
+  - Moss rule
+  - Penn model
+  - density functional theory
+  - TB-mBJ
+  - JARVIS-DFT
+  - materials informatics
+authors:
+  - given-names: Aneesh
+    family-names: Karavadi
+    affiliation: "Texas Academy of Mathematics and Science, University of North Texas, Denton, TX, USA"
+    email: aneeshkaravadi@my.unt.edu
+  - given-names: Ryan Laiju
+    family-names: Samuel
+    affiliation: "Texas Academy of Mathematics and Science, University of North Texas, Denton, TX, USA"
+  - given-names: Soham
+    family-names: Padalkar
+    affiliation: "Texas Academy of Mathematics and Science, University of North Texas, Denton, TX, USA"
+  - given-names: Ridham
+    family-names: Babel
+    affiliation: "Texas Academy of Mathematics and Science, University of North Texas, Denton, TX, USA"
+  - given-names: Varish
+    family-names: Adudodla
+    affiliation: "Texas Academy of Mathematics and Science, University of North Texas, Denton, TX, USA"
+  - given-names: Anish
+    family-names: Boddu
+    affiliation: "Texas Academy of Mathematics and Science, University of North Texas, Denton, TX, USA"
+preferred-citation:
+  type: article
+  title: "Within-crystal and cross-material contributions to the computed refractive index–band gap trade-off"
+  status: in-preparation
+  journal: "npj Computational Materials"
+  year: 2026
+  notes: "Aneesh Karavadi and Ryan Laiju Samuel contributed equally. Manuscript in preparation."
+  authors:
+    - given-names: Aneesh
+      family-names: Karavadi
+      affiliation: "Texas Academy of Mathematics and Science, University of North Texas, Denton, TX, USA"
+      email: aneeshkaravadi@my.unt.edu
+    - given-names: Ryan Laiju
+      family-names: Samuel
+      affiliation: "Texas Academy of Mathematics and Science, University of North Texas, Denton, TX, USA"
+    - given-names: Soham
+      family-names: Padalkar
+      affiliation: "Texas Academy of Mathematics and Science, University of North Texas, Denton, TX, USA"
+    - given-names: Ridham
+      family-names: Babel
+      affiliation: "Texas Academy of Mathematics and Science, University of North Texas, Denton, TX, USA"
+    - given-names: Varish
+      family-names: Adudodla
+      affiliation: "Texas Academy of Mathematics and Science, University of North Texas, Denton, TX, USA"
+    - given-names: Anish
+      family-names: Boddu
+      affiliation: "Texas Academy of Mathematics and Science, University of North Texas, Denton, TX, USA"

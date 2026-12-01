@@ -1,0 +1,28 @@
+{
+  "upload_type": "software",
+  "title": "index-gap-response: code and data for 'Within-crystal and cross-material contributions to the computed refractive index–band gap trade-off'",
+  "description": "<p>Analysis code (Python package <code>pennresp</code> and scripts), the frozen v1.0 study protocol with its amendments, run outputs, tables, figure source data and figures for the paper <em>Within-crystal and cross-material contributions to the computed refractive index–band gap trade-off</em> (in preparation for npj Computational Materials).</p><p>The study uses same-structure OptB88vdW and TB-mBJ calculations from JARVIS-DFT to measure how the computed electronic permittivity of a crystal responds to a band-gap change at fixed structure and composition, separates this within-crystal response from the cross-material (Moss-type) refractive index–band gap trade-off, and tests the transfer to measured refractive indices from the refractiveindex.info database. Code: MIT licence. Derived data and results: CC BY 4.0 (see DATA_LICENSE.md). Raw JARVIS-DFT and refractiveindex.info inputs are restored with <code>scripts/fetch_data.sh</code>.</p>",
+  "creators": [
+    {"name": "Karavadi, Aneesh", "affiliation": "Texas Academy of Mathematics and Science, University of North Texas, Denton, TX, USA"},
+    {"name": "Samuel, Ryan Laiju", "affiliation": "Texas Academy of Mathematics and Science, University of North Texas, Denton, TX, USA"},
+    {"name": "Padalkar, Soham", "affiliation": "Texas Academy of Mathematics and Science, University of North Texas, Denton, TX, USA"},
+    {"name": "Babel, Ridham", "affiliation": "Texas Academy of Mathematics and Science, University of North Texas, Denton, TX, USA"},
+    {"name": "Adudodla, Varish", "affiliation": "Texas Academy of Mathematics and Science, University of North Texas, Denton, TX, USA"},
+    {"name": "Boddu, Anish", "affiliation": "Texas Academy of Mathematics and Science, University of North Texas, Denton, TX, USA"}
+  ],
+  "license": "MIT",
+  "keywords": [
+    "refractive index",
+    "band gap",
+    "electronic permittivity",
+    "Moss rule",
+    "Penn model",
+    "density functional theory",
+    "TB-mBJ",
+    "JARVIS-DFT",
+    "materials informatics"
+  ],
+  "version": "1.0.0",
+  "access_right": "open",
+  "notes": "Aneesh Karavadi and Ryan Laiju Samuel contributed equally. Derived data and results are released under CC BY 4.0 (DATA_LICENSE.md)."
+}

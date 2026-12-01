@@ -1,0 +1,3 @@
+version,run,n_exp,p_exp_V2,ci_lo,ci_hi,diff_V2,diff_ci_lo,diff_ci_hi,decision
+v1.0 literal,results/raw/run_20261201T022312Z_v1_0_literal,51,1.6400706704789598,1.3601438737537164,1.92492953270219,0.9981479989510011,0.7189356728007807,1.2803885545681881,not supported (difference > 0 but p_exp CI lies above the L1 band)
+"v1.1 (A-18..A-20), primary",results/raw/run_20261201T022312Z,49,1.7058216496195302,1.4627677684195064,1.973713431082744,0.9323970198104308,0.6690813582357198,1.1778336262004068,not supported (difference > 0 but p_exp CI lies above the L1 band)

@@ -1,0 +1,37 @@
+{
+  "pc1_diagnostic_runtime_s": 14.250058889389038,
+  "h2_h4_400_boot_runtime_s": 1.3159608840942383,
+  "end_to_end": {
+    "H1_p_hat": 2.0017127820643865,
+    "H1_ci": [
+      1.9958256161470371,
+      2.0078869629422207
+    ],
+    "H1_decision_on_p2_synthetic": "rejected (CI entirely below the calibrated L2 band)",
+    "H4_p_L": 2.0017127820643865,
+    "H4_p_FA": 1.7025528707379323,
+    "H4_p_FB": 2.4622743545255186,
+    "H4_decision": "supported",
+    "H4_expected": "p_FA < p_L < p_FB",
+    "beta_W_code": -1.1863017630147543,
+    "beta_W_numpy": -1.1863017630147537,
+    "beta_B_code": -2.102751362119724,
+    "beta_B_numpy": -2.102751362119729,
+    "NC1_pilot": {
+      "population": "pilot_L",
+      "n": 905,
+      "n_strata": 30,
+      "real_p": 2.0017127820643865,
+      "real_R2": 0.9976589739715428,
+      "perm_R2_q99": 0.31113781886328146,
+      "perm_R2_median": 0.2841745268513188,
+      "perm_p_median": 2.5603373215068976,
+      "perm_p_q01": 2.4500221757630976,
+      "perm_p_q99": 2.684664834521291,
+      "mean_dropped_pairs": 0.0,
+      "pass": true
+    },
+    "implied_D_expected": 1.5,
+    "implied_D": 1.504362005272235
+  }
+}

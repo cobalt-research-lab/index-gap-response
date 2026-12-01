@@ -1,0 +1,11 @@
+control,metric,value,criterion,pass,source
+PC1 p=1 (SYNTHETIC),bias; coverage of 95% CI,-0.0087; 0.838,|bias|<0.05 and coverage 0.92-0.98,False,results/raw/run_20261201T022312Z/02_controls_calibration/pc1_summary_SYNTHETIC.csv
+PC1 p=2 (SYNTHETIC),bias; coverage of 95% CI,-0.0175; 0.810,|bias|<0.05 and coverage 0.92-0.98,False,results/raw/run_20261201T022312Z/02_controls_calibration/pc1_summary_SYNTHETIC.csv
+PC1 p=3 (SYNTHETIC),bias; coverage of 95% CI,-0.0283; 0.812,|bias|<0.05 and coverage 0.92-0.98,False,results/raw/run_20261201T022312Z/02_controls_calibration/pc1_summary_SYNTHETIC.csv
+PC2 single-oscillator analytic check (SYNTHETIC),max |p_hat - k|,4.44e-16,< 1e-6,True,results/calibrated_bands.json
+PC2 calibration (SYNTHETIC),c10; c90,1.0652; 1.2280,c90 <= 1.5 (else ratio-test fallback),True,results/calibrated_bands.json
+Plasma-energy constant (Si),hbar*w_p (eV),16.5962,16.6 +/- 0.1,True,results/calibrated_bands.json
+NC1 permutation (P_L),real R2 vs 99th pct of permuted R2,0.8866 vs 0.5583,real > q99,True,results/raw/run_20261201T022312Z/07_nc1_sensitivity/nc1_summary.csv
+NC1 permutation (P_all),real R2 vs 99th pct of permuted R2,0.7465 vs 0.5060,real > q99,True,results/raw/run_20261201T022312Z/07_nc1_sensitivity/nc1_summary.csv
+NC2 placebo (0<=Delta<0.05 eV),median |y| [95% CI],"0.1101 [0.0817, 0.1209]",< 0.02,False,results/raw/run_20261201T022312Z/03_nc2_nc3/nc2_nc3.json
+NC3 sign concordance (Delta>=0.3 eV),share y>0,0.9873,> 0.9,True,results/raw/run_20261201T022312Z/03_nc2_nc3/nc2_nc3.json
