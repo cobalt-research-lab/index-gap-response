@@ -3,6 +3,11 @@ message: "If you use this software or its derived data, please cite the paper be
 type: software
 title: "index-gap-response: code and data for 'Within-crystal and cross-material contributions to the computed refractive index–band gap trade-off'"
 version: 1.0.0
+doi: 10.5281/zenodo.24704668
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24704669
+    description: "Version 1.0.0 archived on Zenodo"
 license: MIT
 repository-code: "https://github.com/cobalt-research-lab/index-gap-response"
 abstract: >-
