@@ -1,0 +1,19 @@
+source_id,citation,doi_or_url,crossref_check,used_for
+GSC1990,"Goni, Syassen, Cardona, Phys. Rev. B 41, 10104 (1990)",10.1103/PhysRevB.41.10104,OK (title matches),"r=d ln eps_inf/d ln V for GaAs, Ge (abstract)"
+G2014,"Goni et al., Phys. Rev. B 90, 045208 (2014); OSTI 1211389",10.1103/PhysRevB.90.045208,OK,"r for ZnO, GaN, AlN (abstract)"
+AW1996,"Alouani & Wills, Phys. Rev. B 54, 2480 (1996), arXiv:cond-mat/9605005 Table VIII",https://arxiv.org/abs/cond-mat/9605005,not checked,"eps_inf(P=0) of Goni fit for GaAs, Ge (secondary)"
+W1975,"Welber et al., Phys. Rev. B 12, 5729 (1975)",10.1103/PhysRevB.12.5729,OK,GaAs dE0/dP and E0
+B1975,"Biegelsen, Phys. Rev. B 12, 2427 (1975)",10.1103/PhysRevB.12.2427,OK,Si q11 q12 at 3.39 um
+LI1980,"H. H. Li, J. Phys. Chem. Ref. Data 9, 561 (1980)",10.1063/1.555624,OK,"Si, Ge n and dn/dT; Cardona 1959 (1/n)dn/dP"
+SSC1975,"Solid State Commun. 17, 1021 (1975), indirect gap of Si under pressure",doi guessed 10.1016/0038-1098(75)90244-7,FAILED (DOI not found; citation kept by journal/volume/page),Si dEg/dP and Eg
+WW1965,"Waxler & Weir, J. Res. NBS 69A, 325 (1965)",https://nvlpubs.nist.gov (NBS J. Res. open archive),not checked,diamond dn/dP and n
+TN993,"Feldman, Horowitz, Waxler, Dodge, NBS Tech. Note 993 (1979)",https://nvlpubs.nist.gov,not checked,"ZnSe piezo-optic q; ZnSe, ZnS dn/dT, n, alpha_L"
+V1967,"Varshni, Physica 34, 149 (1967)",10.1016/0031-8914(67)90062-6,OK,"Varshni fits Si, Ge (ind. and dir.), GaAs, InP"
+VD1969,"Vedam & Davis, Phys. Rev. 181, 1196 (1969)",10.1103/PhysRev.181.1196,OK,"dn/dP CdS, ZnS, ZnO at 589 nm (not used in primary: CdS excluded >0.8 Eg; ZnS no gap coefficient)"
+ZP1964,"Zallen & Paul, Phys. Rev. 134, A1628 (1964)",10.1103/PhysRev.134.A1628,OK,GaP gap coefficients (GaP excluded: dn/dP only at 0.87 Eg)
+SC1973,"Strehlow & Cook, J. Phys. Chem. Ref. Data 2, 163 (1973)",NIST open reprint,not checked,"ambient gaps (ZnO, ZnSe, diamond, CdTe, ZnS) and ZnS dEg/dT"
+IOFFE,"Ioffe NSM Archive (www.ioffe.ru/SVA/NSM/Semicond/)",http://www.ioffe.ru/SVA/NSM/Semicond/,n/a (handbook),"Ge gap/coeff/B; Si, GaN, AlN, diamond B; GaN Eg; InP eps_inf"
+GS2024,"Gorczyca & Suski, Materials 17, 4022 (2024) Tables 1-2",open access review,not checked,"GaN, AlN gap coefficients (secondary)"
+RII,"refractiveindex.info commit e6d15e3, ZnO/Bond-o (Bond, J. Appl. Phys. 36, 1674 (1965))",local tarball data/raw/refractiveindex_info,n/a (CC0),ZnO eps at 2 um
+A38,"A-38 build results/revision/experiment/build/crystals_A38.csv",project file,n/a,"GaN, AlN eps_exp"
+OTHER,"see raw_*.csv (doi_or_url, location, verbatim_quote per row)",,,remaining values

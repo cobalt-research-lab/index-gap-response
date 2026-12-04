@@ -1,0 +1,37 @@
+{"event": "start", "n": 50, "ncores": 7, "utc": "2026-12-01T07:43:07Z"}
+{"event": "dispatch", "jid": "JVASP-121176", "utc": "2026-12-01T07:43:07Z"}
+{"event": "dispatch", "jid": "JVASP-133773", "utc": "2026-12-01T07:43:07Z"}
+{"event": "dispatch", "jid": "JVASP-138862", "utc": "2026-12-01T07:43:07Z"}
+{"event": "dispatch", "jid": "JVASP-37015", "utc": "2026-12-01T07:43:07Z"}
+{"event": "dispatch", "jid": "JVASP-117700", "utc": "2026-12-01T07:43:07Z"}
+{"event": "dispatch", "jid": "JVASP-36650", "utc": "2026-12-01T07:43:07Z"}
+{"event": "dispatch", "jid": "JVASP-138861", "utc": "2026-12-01T07:43:07Z"}
+{"event": "finished", "jid": "JVASP-37015", "extra": [], "rc": 1, "status": "error", "wall_s": 230, "utc": "2026-12-01T07:46:57Z"}
+{"event": "replacement", "excluded": "JVASP-37015", "status": "error", "replacement": "JVASP-8115", "group": "L", "utc": "2026-12-01T07:46:57Z"}
+{"event": "dispatch", "jid": "JVASP-35159", "utc": "2026-12-01T07:46:57Z"}
+{"event": "finished", "jid": "JVASP-138862", "extra": [], "rc": 0, "status": "excluded", "wall_s": 1363, "utc": "2026-12-01T08:05:50Z"}
+{"event": "replacement", "excluded": "JVASP-138862", "status": "excluded", "replacement": "JVASP-121071", "group": "L", "utc": "2026-12-01T08:05:53Z"}
+{"event": "dispatch", "jid": "JVASP-3690", "utc": "2026-12-01T08:05:53Z"}
+{"event": "finished", "jid": "JVASP-3690", "extra": [], "rc": 1, "status": "error", "wall_s": 1189, "utc": "2026-12-01T08:25:42Z"}
+{"event": "replacement", "excluded": "JVASP-3690", "status": "error", "replacement": "JVASP-118598", "group": "L", "utc": "2026-12-01T08:25:45Z"}
+{"event": "dispatch", "jid": "JVASP-36531", "utc": "2026-12-01T08:25:45Z"}
+{"event": "finished", "jid": "JVASP-138861", "extra": [], "rc": 0, "status": "excluded", "wall_s": 4008, "utc": "2026-12-01T08:49:55Z"}
+{"event": "replacement", "excluded": "JVASP-138861", "status": "excluded", "replacement": "JVASP-38507", "group": "L", "utc": "2026-12-01T08:49:57Z"}
+{"event": "dispatch", "jid": "JVASP-56283", "utc": "2026-12-01T08:49:57Z"}
+{"event": "finished", "jid": "JVASP-36531", "extra": [], "rc": 1, "status": "error", "wall_s": 4449, "utc": "2026-12-01T09:39:54Z"}
+{"event": "replacement", "excluded": "JVASP-36531", "status": "error", "replacement": "JVASP-65769", "group": "N", "utc": "2026-12-01T09:39:56Z"}
+{"event": "dispatch", "jid": "JVASP-134145", "utc": "2026-12-01T09:39:56Z"}
+{"event": "finished", "jid": "JVASP-121176", "extra": [], "rc": 0, "status": "excluded", "wall_s": 8809, "utc": "2026-12-01T10:09:55Z"}
+{"event": "replacement", "excluded": "JVASP-121176", "status": "excluded", "replacement": "JVASP-4183", "group": "L", "utc": "2026-12-01T10:09:58Z"}
+{"event": "dispatch", "jid": "JVASP-51015", "utc": "2026-12-01T10:09:58Z"}
+{"event": "retry", "jid": "JVASP-37015", "utc": "2026-12-01T16:30:00Z", "note": "post hoc P-2/P-3: SCF divergence now falls back to the second mixer"}
+{"event": "retry", "jid": "JVASP-3690", "utc": "2026-12-01T16:30:00Z", "note": "post hoc P-1/P-3: PBE crash fixed"}
+{"event": "retry", "jid": "JVASP-36531", "utc": "2026-12-01T16:30:00Z", "note": "post hoc P-1/P-3: PBE crash fixed"}
+{"event": "adopt_running", "jid": "JVASP-133773", "utc": "2026-12-01T16:21:19Z"}
+{"event": "adopt_running", "jid": "JVASP-117700", "utc": "2026-12-01T16:21:19Z"}
+{"event": "adopt_running", "jid": "JVASP-36650", "utc": "2026-12-01T16:21:19Z"}
+{"event": "adopt_running", "jid": "JVASP-35159", "utc": "2026-12-01T16:21:19Z"}
+{"event": "adopt_running", "jid": "JVASP-56283", "utc": "2026-12-01T16:21:19Z"}
+{"event": "adopt_running", "jid": "JVASP-134145", "utc": "2026-12-01T16:21:19Z"}
+{"event": "adopt_running", "jid": "JVASP-51015", "utc": "2026-12-01T16:21:19Z"}
+{"event": "start", "n": 49, "ncores": 7, "utc": "2026-12-01T16:21:21Z"}

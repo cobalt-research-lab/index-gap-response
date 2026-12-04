@@ -1,0 +1,4 @@
+# A-39 freeze record (empirical within-material slope). Written before any value was extracted into the analysis.
+frozen_utc: 2026-12-04T15:49:22Z
+sha256  research/AMENDMENT_A39_empirical_within.md
+c313edd2437f1784dc7efc76a82e1c5dcffc0a6a7f62c68510f1056c3f6770e1  research/AMENDMENT_A39_empirical_within.md

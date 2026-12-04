@@ -1,0 +1,9 @@
+jid,group,formula,family,nat,role,run_order,excluded,complete,exclusion_reason,Nv_A,tb09_c0,mesh_tb09,k_density_tb09,k_converged_tb09,nbands,n_occ,n_electrons_paw,mesh_pbe,k_density_pbe,k_converged_pbe,a40_status,a40_reason,in_primary_analysis,pbe_valid
+JVASP-117700,L,BeS,chalcogenide,4,sample,5.0,False,True,,16,1.2231498935501532,9x15x6,4.0,True,32.0,8.0,16.0,9x15x6,4.0,True,analysable,,True,True
+JVASP-133773,L,BNaS2,chalcogenide,4,sample,2.0,False,False,,16,1.250898337272727,13x13x13,5.5,True,44.0,11.0,22.0,,,,incomplete,"missing tb09_h-2.0, tb09_h-1.0, tb09_h+1.0, tb09_h+2.0, tb09_h+3.0, pbe_h+0.0",False,False
+JVASP-35159,L,BKN2Na2,pnictide,6,sample,8.0,False,False,,16,1.400244708948732,7x7x5,4.0,True,72.0,18.0,36.0,,,,incomplete,"missing tb09_h-2.0, tb09_h-1.0, tb09_h+1.0, tb09_h+2.0, pbe_h+0.0",False,False
+JVASP-36531,N,HfN2Zn,pnictide,4,sample,10.0,False,True,,16,1.3304869519602744,9x9x5,4.0,True,68.0,17.0,34.0,13x13x7,5.5,True,analysable,,True,True
+JVASP-36650,L,MgN2Si,pnictide,4,sample,6.0,False,True,,16,1.3155411859123742,11x11x6,4.0,True,48.0,12.0,24.0,11x11x6,4.0,True,analysable,,True,True
+JVASP-3690,L,H3KMg,other,5,sample,9.0,False,True,,6,1.304109807781497,7x7x7,4.0,True,44.0,11.0,22.0,7x7x7,4.0,True,analysable,,True,True
+JVASP-51015,L,HKO,oxide,6,sample,13.0,False,True,,16,1.4725954643585417,7x7x5,4.0,True,64.0,16.0,32.0,7x7x5,4.0,True,analysable,,True,True
+JVASP-56283,N,INSr2,mixed_anion,4,sample,11.0,False,False,,16,1.2662492223401853,8x8x8,4.0,True,64.0,16.0,32.0,,,,incomplete,"missing tb09_h-2.0, tb09_h-1.0, tb09_h+1.0, tb09_h+2.0, tb09_h+3.0, pbe_h+0.0",False,False

@@ -1,0 +1,121 @@
+{
+ "P_all_entries": 4468,
+ "mode": "asfrozen",
+ "SH17_rows_with_nD": 2946,
+ "SH17_stage": {
+  "formula_not_in_P_all": 2598,
+  "formula_in_P_all": 307,
+  "nonstoichiometric_specimen": 32,
+  "parse_fail_measured": 9
+ },
+ "SH17_stoich_in_P_all": {
+  "stoichiometric": 259,
+  "near_stoichiometric": 48
+ },
+ "SH17_match_status": {
+  "matched": 211,
+  "optical_class_not_in_P_all": 46,
+  "keyword_spg_not_in_P_all": 26,
+  "observed_polymorph_absent": 24
+ },
+ "SH17_pstat": {
+  "P-resolved": 162,
+  "P-insensitive": 38,
+  "P-ambiguous": 11
+ },
+ "NZ25_rows_with_n": 59,
+ "NZ25_stage": {
+  "formula_in_P_all": 35,
+  "formula_not_in_P_all": 24
+ },
+ "NZ25_match_status": {
+  "matched": 32,
+  "observed_polymorph_absent": 3
+ },
+ "NZ25_pstat": {
+  "P-resolved": 24,
+  "P-insensitive": 5,
+  "P-ambiguous": 3
+ },
+ "cross_source_volume_formulas": {},
+ "rii_pages_main_shelf": 1158,
+ "rii_pages_eligible_after_screen": 488,
+ "rii_page_match_status": {
+  "formula_not_in_P_all": 260,
+  "matched": 215,
+  "optical_class_not_in_P_all": 10,
+  "keyword_spg_not_in_P_all": 3
+ },
+ "rii_page_pstat": {
+  "P-resolved": 109,
+  "P-insensitive": 60,
+  "P-ambiguous": 46
+ },
+ "rii_page_extract_status": {
+  "ok": 103,
+  "reject_r2": 59,
+  "window_too_narrow": 50,
+  "formula6_gas": 1,
+  "reject_b_le_0": 1,
+  "no_n_data": 1
+ },
+ "rii_units": 155,
+ "rii_units_r1_status": {
+  "ok": 66,
+  "window_too_narrow": 39,
+  "reject_r2": 21,
+  "component_failed:reject_r2": 19,
+  "component_failed:window_too_narrow": 5,
+  "unpaired_anisotropic": 2,
+  "formula6_gas": 1,
+  "no_n_data": 1,
+  "reject_b_le_0": 1
+ },
+ "units_by_source_route_tier": {
+  "NZ25|R2|Q2": 22,
+  "NZ25|R2|Q3": 9,
+  "NZ25|R2|excluded_correction_too_large": 1,
+  "RII|R1|Q1": 47,
+  "RII|R1|Q3": 19,
+  "RII|R2_RII|Q2": 47,
+  "RII|R2_RII|Q3": 52,
+  "RII|R2_RII|excluded_correction_too_large": 14,
+  "SH17|R2|Q2": 160,
+  "SH17|R2|Q3": 49,
+  "SH17|R2|excluded_correction_too_large": 2
+ },
+ "crystals_by_tier": {
+  "Q2": 100,
+  "Q3": 37,
+  "Q1": 31
+ },
+ "formulas_by_tier": {
+  "Q1": 31,
+  "Q2": 89,
+  "Q3": 32
+ },
+ "S_primary_crystals": 131,
+ "S_primary_formulas": 119,
+ "S_all_crystals": 168,
+ "H5_49_found_any_tier": 40,
+ "H5_49_in_S_primary": 31,
+ "H5_49_status": {
+  "same_jid_in_S_primary": 31,
+  "same_jid_Q3": 9,
+  "not_found_same_jid": 9,
+  "eps_identical_where_Q1": 27
+ },
+ "calibration": {
+  "route": "rho",
+  "E_D_eV": 2.1039232721873407,
+  "r": 1.879613431541844,
+  "r_p25": 1.5031616273799802,
+  "r_p75": 2.182368404772596,
+  "n_materials": 24,
+  "n_formulas": 24,
+  "loo_median_abs_rel_err_epsm1": 0.02166428028032874,
+  "loo_median_rel_err_epsm1": 0.0013891008903511581,
+  "uncorrected_median_abs_rel_err_epsm1": 0.09710805739751527,
+  "uncorrected_median_rel_err_epsm1": 0.09710805739751527
+ }
+}

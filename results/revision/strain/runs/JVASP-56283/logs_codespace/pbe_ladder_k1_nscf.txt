@@ -1,0 +1,302 @@
+
+  ___ ___ ___ _ _ _  
+ |   |   |_  | | | | 
+ | | | | | . | | | | 
+ |__ |  _|___|_____|  26.11.0
+ |___|_|             
+
+User:   codespace@codespaces-c9f266
+Date:   Fri Dec  4 17:05:14 2026
+Arch:   x86_64
+Pid:    18567
+CWD:    /tmp/a40/repo
+units:  Angstrom and eV
+cores:  1
+OpenMP: False
+
+Versions:
+  Python: 3.13.18
+  ASE:    3.30.0
+  Numpy:  2.5.5
+  Scipy:  1.18.1
+  Libxc:  7.0.0
+
+Paths:
+  gpaw:  /tmp/a40/env/lib/python3.13/site-packages/gpaw
+  _gpaw: /tmp/a40/env/lib/python3.13/site-packages/
+        _gpaw.cpython-313-x86_64-linux-gnu.so
+  ase:   /tmp/a40/env/lib/python3.13/site-packages/ase
+  numpy: /tmp/a40/env/lib/python3.13/site-packages/numpy
+  scipy: /tmp/a40/env/lib/python3.13/site-packages/scipy
+
+Git-hashes:
+
+OMP_NUM_THREADS: 1
+
+Input parameters:
+  convergence: {bands: 64}
+  gpts: [42 42 42]
+  kpts: {gamma: True,
+         size: (11, 11, 11)}
+  maxiter: 300
+  mixer: {backend: pulay,
+          beta: 0.1,
+          method: separate,
+          nmaxold: 5,
+          weight: 50.0}
+  mode: {ecut: 500.0,
+         name: pw}
+  nbands: 72
+  occupations: {name: fermi-dirac,
+                width: 0.001}
+  symmetry: {tolerance: 1e-05}
+  xc: PBE
+
+Initialize ...
+
+species:
+  Sr:
+    name:    Strontium
+    id:      1681cef0785a8ddd65899c0215808a0d
+    Z:       38.0
+    valence: 10
+    core:    28
+    charge:  0.0  # [|e|]
+    file:    /tmp/a40/env/lib/python3.13/site-packages/gpaw_data/setups/Sr.PBE.gz
+    compensation charges:
+      type: gauss
+      rc: 0.40  # [Å]
+      lmax: 2
+    cutoffs:
+      filter: 2.39  # [Å]
+      core: 1.85  # [Å]
+    projectors
+    | kind |    occ | energy [eV] | rcut [Å] |
+    |------|--------|-------------|----------|
+    |   4s |  2.000 |     -40.883 |    1.291 |
+    |   5s |  2.000 |      -3.525 |    1.291 |
+    |   4p |  6.000 |     -22.826 |    1.291 |
+    |    p |        |       4.386 |    1.291 |
+    |    d |        |       0.000 |    1.254 |
+  
+    Using partial waves for Sr as LCAO basis
+
+  I:
+    name:    Iodine
+    id:      91405a398e4dfe788ff04f57531604ec
+    Z:       53.0
+    valence: 7
+    core:    46
+    charge:  0.0  # [|e|]
+    file:    /tmp/a40/env/lib/python3.13/site-packages/gpaw_data/setups/I.PBE.gz
+    compensation charges:
+      type: gauss
+      rc: 0.37  # [Å]
+      lmax: 2
+    cutoffs:
+      filter: 2.06  # [Å]
+      core: 2.90  # [Å]
+    projectors
+    | kind |    occ | energy [eV] | rcut [Å] |
+    |------|--------|-------------|----------|
+    |   5s |  2.000 |     -17.382 |    1.164 |
+    |   5p |  5.000 |      -7.088 |    1.164 |
+    |    s |        |       9.829 |    1.164 |
+    |    p |        |      20.123 |    1.164 |
+    |    d |        |       0.000 |    1.164 |
+  
+    Using partial waves for I as LCAO basis
+
+  N:
+    name:    Nitrogen
+    id:      f7500608b86eaa90eef8b1d9a670dc53
+    Z:       7.0
+    valence: 5
+    core:    2
+    charge:  0.0  # [|e|]
+    file:    /tmp/a40/env/lib/python3.13/site-packages/gpaw_data/setups/N.PBE.gz
+    compensation charges:
+      type: gauss
+      rc: 0.18  # [Å]
+      lmax: 2
+    cutoffs:
+      filter: 1.11  # [Å]
+      core: 0.96  # [Å]
+    projectors
+    | kind |    occ | energy [eV] | rcut [Å] |
+    |------|--------|-------------|----------|
+    |   2s |  2.000 |     -18.583 |    0.603 |
+    |   2p |  3.000 |      -7.089 |    0.529 |
+    |    s |        |       8.629 |    0.603 |
+    |    p |        |      20.123 |    0.529 |
+    |    d |        |       0.000 |    0.577 |
+  
+    Using partial waves for N as LCAO basis
+
+Reference energy: -368016.057186  # eV
+
+Spin-paired calculation
+
+Convergence criteria:
+ Maximum [total energy] change in last 3 cyles: 0.0005 eV / valence electron
+ Maximum integral of absolute [dens]ity residual: 0.0001 electrons / valence electron
+ Maximum integral of absolute [eigenst]ate residual squared: 4e-08 eV^2 / valence electron
+ Maximum number of scf [iter]ations: 300
+ (Square brackets indicate name in SCF output, whereas a 'c' in
+ the SCF output indicates the quantity has converged.)
+
+Symmetries present (total): 12
+
+  ( 1  0  0)  ( 1  0  0)  ( 0  1  0)  ( 0  1  0)  ( 0  0  1)  ( 0  0  1)
+  ( 0  1  0)  ( 0  0  1)  ( 1  0  0)  ( 0  0  1)  ( 1  0  0)  ( 0  1  0)
+  ( 0  0  1)  ( 0  1  0)  ( 0  0  1)  ( 1  0  0)  ( 0  1  0)  ( 1  0  0)
+
+  ( 0  0 -1)  ( 0  0 -1)  ( 0 -1  0)  ( 0 -1  0)  (-1  0  0)  (-1  0  0)
+  ( 0 -1  0)  (-1  0  0)  ( 0  0 -1)  (-1  0  0)  ( 0  0 -1)  ( 0 -1  0)
+  (-1  0  0)  ( 0 -1  0)  (-1  0  0)  ( 0  0 -1)  ( 0 -1  0)  ( 0  0 -1)
+
+1331 k-points: 11 x 11 x 11 Monkhorst-Pack grid
+146 k-points in the irreducible part of the Brillouin zone
+       k-points in crystal coordinates                weights
+   0:     0.00000000    0.00000000    0.00000000          1/1331
+   1:     0.09090909    0.00000000   -0.09090909          6/1331
+   2:     0.09090909    0.00000000    0.00000000          6/1331
+   3:     0.09090909    0.09090909   -0.09090909          6/1331
+   4:     0.09090909    0.09090909    0.00000000          6/1331
+   5:     0.09090909    0.09090909    0.09090909          2/1331
+   6:     0.18181818   -0.09090909   -0.09090909          6/1331
+   7:     0.18181818    0.00000000   -0.18181818          6/1331
+   8:     0.18181818    0.00000000   -0.09090909         12/1331
+   9:     0.18181818    0.00000000    0.00000000          6/1331
+          ...
+ 145:     0.45454545    0.45454545    0.45454545          2/1331
+
+Wave functions: Plane wave expansion
+  Cutoff energy: 500.000 eV
+  Number of coefficients (min, max): 2712, 2771
+  Pulay-stress correction: 0.000000 eV/Ang^3 (de/decut=0.000000)
+  Using FFTW library
+  ScaLapack parameters: grid=1x1, blocksize=None
+  Wavefunction extrapolation:
+    Improved wavefunction reuse through dual PAW basis 
+
+Occupation numbers: Fermi-Dirac:
+  width: 0.0010  # eV
+ 
+
+Eigensolver
+   Davidson(niter=2) 
+
+Densities:
+  Coarse grid: 42*42*42 grid
+  Fine grid: 84*84*84 grid
+  Total Charge: 0.000000 
+
+Density mixing:
+  Method: separate
+  Backend: pulay
+  Linear mixing parameter: 0.1
+  old densities: 5
+  Width of damping distribution: 1.1
+  Damping of long wavelength oscillations: 50 
+
+Hamiltonian:
+  XC and Coulomb potentials evaluated on a 84*84*84 grid
+  Using the PBE Exchange-Correlation functional
+  External potential:
+    NoExternalPotential
+ 
+
+XC parameters: PBE with 2 nearest neighbor stencil
+
+Memory estimate:
+  Process memory now: 850.43 MiB
+  Calculator: 573.27 MiB
+    Density: 24.72 MiB
+      Arrays: 14.70 MiB
+      Localized functions: 4.37 MiB
+      Mixer: 5.65 MiB
+    Hamiltonian: 9.73 MiB
+      Arrays: 9.61 MiB
+      XC: 0.00 MiB
+      Poisson: 0.00 MiB
+      vbar: 0.12 MiB
+    Wavefunctions: 538.83 MiB
+      Arrays psit_nG: 444.47 MiB
+      Eigensolver: 4.05 MiB
+      Projections: 8.34 MiB
+      Projectors: 72.97 MiB
+      PW-descriptor: 9.00 MiB
+
+Total number of cores used: 1
+
+Number of atoms: 4
+Number of atomic orbitals: 18
+Number of bands in calculation: 72
+Number of valence electrons: 32
+Bands to converge: 64
+
+... initialized
+
+Initializing position-dependent things.
+
+Creating initial wave functions:
+  18 bands from LCAO basis set
+  54 bands from random numbers
+
+                             
+                             
+                             
+                             
+                    Sr       
+                             
+                             
+                             
+                             
+                             
+                             
+                             
+               N             
+                             
+                             
+                             
+                             
+                             
+                             
+                             
+           Sr                
+                             
+                             
+                             
+                             
+                             
+       I                     
+                             
+                             
+                             
+                             
+
+Atomic positions and initial magnetic moments
+
+Positions:
+   0 Sr     1.279844    0.771639    4.967053    ( 0.0000,  0.0000,  0.0000)
+   1 Sr     4.442835    2.678659   17.242564    ( 0.0000,  0.0000,  0.0000)
+   2 I     -0.000000   -0.000000   -0.000000    ( 0.0000,  0.0000,  0.0000)
+   3 N      2.861340    1.725149   11.104809    ( 0.0000,  0.0000,  0.0000)
+
+Unit cell:
+           periodic     x           y           z      points  spacing
+  1. axis:    yes    3.890286    0.006445    7.069992    42     0.0817
+  2. axis:    yes    1.821702    3.437407    7.069992    42     0.0817
+  3. axis:    yes    0.010691    0.006446    8.069634    42     0.0817
+
+  Lengths:   8.069644   8.069644   8.069644
+  Angles:   28.746015  28.746015  28.746015
+
+Effective grid spacing dv^(1/3) = 0.1132
+
+iter:   1 17:07:28   -16.982512   +3.37       c
+iter:   2 17:09:16   -17.019513   +1.71       c
+iter:   3 17:11:05   -17.019661   +0.53       c
+iter:   4 17:12:55   -17.019665c  -0.30       c
+iter:   5 17:14:45   -17.019665c  -1.08       c

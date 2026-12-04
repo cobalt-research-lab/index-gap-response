@@ -1,0 +1,54 @@
+{
+ "mesh": [
+  7,
+  7,
+  7
+ ],
+ "nbands": 44,
+ "Eg_fund": 2.915315287026456,
+ "Eg_dir": 4.901543097977603,
+ "nibzk": 20,
+ "t_nscf_s": 36.05844163894653,
+ "eps_xyz": [
+  3.6230989161784786,
+  3.623098916178478,
+  3.623098916178477
+ ],
+ "eps": 3.6230989161784777,
+ "t_df_s": 6.780395746231079,
+ "density": 4.0,
+ "level": "PBE",
+ "kind": "h",
+ "pct": 0.0,
+ "volume": 63.76963582304496,
+ "status": "ok",
+ "tb09_c": null,
+ "c_mode": null,
+ "scf": {
+  "scf_mesh": [
+   7,
+   7,
+   7
+  ],
+  "attempts": [
+   {
+    "mixer": [
+     0.1,
+     5,
+     50.0
+    ],
+    "converged": true,
+    "niter": 21,
+    "t_s": 20.315585136413574
+   }
+  ],
+  "n_electrons": 22.0
+ },
+ "from_ladder": true,
+ "host": "codespace",
+ "host_name": "",
+ "amendment": "A-40",
+ "jid": "JVASP-3690",
+ "state": "pbe_h+0.0",
+ "finished_utc": "2026-12-04T16:10:08Z"
+}

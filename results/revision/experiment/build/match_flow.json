@@ -1,0 +1,398 @@
+{
+ "P_all_entries": 4468,
+ "mode": "A38a",
+ "SH17_rows_with_nD": 2946,
+ "SH17_stage": {
+  "formula_not_in_P_all": 2598,
+  "formula_in_P_all": 307,
+  "nonstoichiometric_specimen": 32,
+  "parse_fail_measured": 9
+ },
+ "SH17_stoich_in_P_all": {
+  "stoichiometric": 259,
+  "near_stoichiometric": 48
+ },
+ "SH17_match_status": {
+  "matched": 211,
+  "optical_class_not_in_P_all": 46,
+  "keyword_spg_not_in_P_all": 26,
+  "observed_polymorph_absent": 24
+ },
+ "SH17_pstat": {
+  "P-resolved": 162,
+  "P-insensitive": 38,
+  "P-ambiguous": 11
+ },
+ "NZ25_rows_with_n": 59,
+ "NZ25_stage": {
+  "formula_in_P_all": 35,
+  "formula_not_in_P_all": 24
+ },
+ "NZ25_match_status": {
+  "matched": 32,
+  "observed_polymorph_absent": 3
+ },
+ "NZ25_pstat": {
+  "P-resolved": 24,
+  "P-insensitive": 5,
+  "P-ambiguous": 3
+ },
+ "cross_source_volume_formulas": {
+  "CaCl2H12O6": [
+   "JVASP-55701"
+  ],
+  "Cl6K2Sn": [
+   "JVASP-8594"
+  ],
+  "Cl6Rb2Sn": [
+   "JVASP-3606"
+  ],
+  "BeO": [
+   "JVASP-58368"
+  ],
+  "MgO": [
+   "JVASP-116"
+  ],
+  "CaO": [
+   "JVASP-1405"
+  ],
+  "OSr": [
+   "JVASP-1390"
+  ],
+  "BaO": [
+   "JVASP-1306"
+  ],
+  "OZn": [
+   "JVASP-1195"
+  ],
+  "HgO": [
+   "JVASP-2133"
+  ],
+  "B2O3": [
+   "JVASP-14147"
+  ],
+  "Al2O3": [
+   "JVASP-32"
+  ],
+  "O2Si": [
+   "JVASP-34584",
+   "JVASP-58348",
+   "JVASP-58394"
+  ],
+  "O2Ti": [
+   "JVASP-104",
+   "JVASP-18983",
+   "JVASP-5"
+  ],
+  "GeO2": [
+   "JVASP-8065"
+  ],
+  "O2Sn": [
+   "JVASP-1228"
+  ],
+  "HfO2": [
+   "JVASP-9147"
+  ],
+  "HLiO": [
+   "JVASP-116129"
+  ],
+  "BeH2O2": [
+   "JVASP-52903"
+  ],
+  "BInO3": [
+   "JVASP-10073"
+  ],
+  "B2Mg3O6": [
+   "JVASP-21529"
+  ],
+  "B2Mg2O5": [
+   "JVASP-57799"
+  ],
+  "AlBMgO4": [
+   "JVASP-95270"
+  ],
+  "B2Ca3O6": [
+   "JVASP-19056"
+  ],
+  "B4O7Sr": [
+   "JVASP-57797"
+  ],
+  "B6O13Zn4": [
+   "JVASP-21247"
+  ],
+  "Al3B4O12Y": [
+   "JVASP-21124"
+  ],
+  "BClH4Na2O4": [
+   "JVASP-52774"
+  ],
+  "BBe2F2KO3": [
+   "JVASP-62989"
+  ],
+  "BBe2F2O3Rb": [
+   "JVASP-90270"
+  ],
+  "B3Ca5FO9": [
+   "JVASP-9990"
+  ],
+  "BCaHO3": [
+   "JVASP-62735"
+  ],
+  "AlBBaF2O3": [
+   "JVASP-58253"
+  ],
+  "B4C2Ca4H6MgO18": [
+   "JVASP-60915"
+  ],
+  "CHKO3": [
+   "JVASP-5278"
+  ],
+  "CNa2O3": [
+   "JVASP-9379"
+  ],
+  "C2MgNa2O6": [
+   "JVASP-9755"
+  ],
+  "C2CaK2O6": [
+   "JVASP-9975"
+  ],
+  "CMgO3": [
+   "JVASP-9711"
+  ],
+  "CCaO3": [
+   "JVASP-9573"
+  ],
+  "BaCO3": [
+   "JVASP-47709"
+  ],
+  "CO3Zn": [
+   "JVASP-10573"
+  ],
+  "NNaO3": [
+   "JVASP-9608"
+  ],
+  "Na2O3Si": [
+   "JVASP-9609"
+  ],
+  "AlNaO6Si2": [
+   "JVASP-58320"
+  ],
+  "Ca2O4Si": [
+   "JVASP-143209",
+   "JVASP-53054"
+  ],
+  "BCaHO5Si": [
+   "JVASP-61086"
+  ],
+  "CaO5SiTi": [
+   "JVASP-9792"
+  ],
+  "CaH2O5SiZn": [
+   "JVASP-52878"
+  ],
+  "O4SiZr": [
+   "JVASP-9686"
+  ],
+  "Al2O5Si": [
+   "JVASP-58434",
+   "JVASP-59283"
+  ],
+  "Al2Ca2O7Si": [
+   "JVASP-57520"
+  ],
+  "Ca2MgO7Si2": [
+   "JVASP-14248"
+  ],
+  "O7Sc2Si2": [
+   "JVASP-9725"
+  ],
+  "Ag2HO4P": [
+   "JVASP-87313"
+  ],
+  "H2KO4P": [
+   "JVASP-52867"
+  ],
+  "H2O4PRb": [
+   "JVASP-51700"
+  ],
+  "Ag3O4P": [
+   "JVASP-9585"
+  ],
+  "O4PSc": [
+   "JVASP-9586"
+  ],
+  "Ga3O7P": [
+   "JVASP-9381"
+  ],
+  "AlFNaO4P": [
+   "JVASP-58408"
+  ],
+  "HO5PZn2": [
+   "JVASP-52409"
+  ],
+  "Ag2O4S": [
+   "JVASP-9727"
+  ],
+  "K2O4S": [
+   "JVASP-53187"
+  ],
+  "H3NaO5S": [
+   "JVASP-52841"
+  ],
+  "ClO4Rb": [
+   "JVASP-87975"
+  ],
+  "CaO3Ti": [
+   "JVASP-8101"
+  ],
+  "O3SrTi": [
+   "JVASP-8082"
+  ],
+  "NaO3V": [
+   "JVASP-56807"
+  ],
+  "O4VY": [
+   "JVASP-11787"
+  ],
+  "Cr2K3NaO8": [
+   "JVASP-11816"
+  ],
+  "GeMgO3": [
+   "JVASP-21249"
+  ],
+  "AsBO4": [
+   "JVASP-61358"
+  ],
+  "KNbO3": [
+   "JVASP-8083"
+  ],
+  "MoO4Sr": [
+   "JVASP-11681"
+  ],
+  "Mg2O4Sn": [
+   "JVASP-39198"
+  ],
+  "INaO4": [
+   "JVASP-12757"
+  ],
+  "IKO4": [
+   "JVASP-12546"
+  ],
+  "IO4Rb": [
+   "JVASP-12529"
+  ],
+  "KO3Ta": [
+   "JVASP-1127"
+  ],
+  "O4SrW": [
+   "JVASP-89050"
+  ],
+  "H4INaO2": [
+   "JVASP-85781"
+  ],
+  "IRb": [
+   "JVASP-1945"
+  ],
+  "IK": [
+   "JVASP-1942"
+  ],
+  "INa": [
+   "JVASP-1996"
+  ],
+  "BrK": [
+   "JVASP-1993"
+  ],
+  "BrRb": [
+   "JVASP-1921"
+  ],
+  "BrNa": [
+   "JVASP-1951"
+  ],
+  "BrH4N": [
+   "JVASP-12552"
+  ],
+  "AgNO3": [
+   "JVASP-8165"
+  ]
+ },
+ "rii_pages_main_shelf": 1158,
+ "rii_pages_eligible_after_screen": 488,
+ "rii_page_match_status": {
+  "formula_not_in_P_all": 260,
+  "matched": 215,
+  "optical_class_not_in_P_all": 10,
+  "keyword_spg_not_in_P_all": 3
+ },
+ "rii_page_pstat": {
+  "P-resolved": 107,
+  "P-ambiguous": 67,
+  "P-insensitive": 41
+ },
+ "rii_page_extract_status": {
+  "ok": 103,
+  "reject_r2": 59,
+  "window_too_narrow": 50,
+  "formula6_gas": 1,
+  "reject_b_le_0": 1,
+  "no_n_data": 1
+ },
+ "rii_units": 155,
+ "rii_units_r1_status": {
+  "ok": 66,
+  "window_too_narrow": 39,
+  "reject_r2": 21,
+  "component_failed:reject_r2": 19,
+  "component_failed:window_too_narrow": 5,
+  "unpaired_anisotropic": 2,
+  "formula6_gas": 1,
+  "no_n_data": 1,
+  "reject_b_le_0": 1
+ },
+ "units_by_source_route_tier": {
+  "NZ25|R2|Q2": 22,
+  "NZ25|R2|Q3": 9,
+  "NZ25|R2|excluded_correction_too_large": 1,
+  "RII|R1|Q1": 43,
+  "RII|R1|Q3": 23,
+  "RII|R2_RII|Q2": 36,
+  "RII|R2_RII|Q3": 63,
+  "RII|R2_RII|excluded_correction_too_large": 14,
+  "SH17|R2|Q2": 160,
+  "SH17|R2|Q3": 49,
+  "SH17|R2|excluded_correction_too_large": 2
+ },
+ "crystals_by_tier": {
+  "Q2": 92,
+  "Q3": 46,
+  "Q1": 29
+ },
+ "formulas_by_tier": {
+  "Q1": 29,
+  "Q2": 81,
+  "Q3": 42
+ },
+ "S_primary_crystals": 121,
+ "S_primary_formulas": 109,
+ "S_all_crystals": 167,
+ "H5_49_found_any_tier": 40,
+ "H5_49_in_S_primary": 27,
+ "H5_49_status": {
+  "same_jid_in_S_primary": 27,
+  "same_jid_Q3": 13,
+  "not_found_same_jid": 9,
+  "eps_identical_where_Q1": 27
+ },
+ "calibration": {
+  "route": "rho",
+  "E_D_eV": 2.1039232721873407,
+  "r": 1.879613431541844,
+  "r_p25": 1.4466152606650047,
+  "r_p75": 2.1925229573124136,
+  "n_materials": 22,
+  "n_formulas": 22,
+  "loo_median_abs_rel_err_epsm1": 0.0337474924759098,
+  "loo_median_rel_err_epsm1": 0.0013891008903511581,
+  "uncorrected_median_abs_rel_err_epsm1": 0.10978580163713292,
+  "uncorrected_median_rel_err_epsm1": 0.10978580163713292
+ }
+}

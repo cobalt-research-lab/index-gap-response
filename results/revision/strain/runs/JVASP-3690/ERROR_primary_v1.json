@@ -1,0 +1,4 @@
+{
+ "jid": "JVASP-3690",
+ "traceback": "Traceback (most recent call last):\n  File \"scripts/strain/run_crystal.py\", line 261, in main\n    run_primary(cr)\n    ~~~~~~~~~~~^^^^\n  File \"scripts/strain/run_crystal.py\", line 224, in run_primary\n    pl = cr.ladder('PBE', start_density=lad['ladder'][lad['chosen']]['density']); progress_note(jid, 'pbe_ladder')\n  File \"scripts/strain/run_crystal.py\", line 134, in ladder\n    calc, info = scf(a, level, None, scf_mesh, self.logdir, state)\n                 ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"scripts/strain/run_crystal.py\", line 56, in scf\n    info['attempts'].append({'mixer': list(mx), 'converged': ok, 'niter': int(calc.scf.niter) if calc.scf else None,\n                                                                                                 ^^^^^^^^\nAttributeError: 'ASECalculator' object has no attribute 'scf'\n"
+}

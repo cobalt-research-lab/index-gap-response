@@ -45,6 +45,22 @@ Archived on Zenodo: version 1.0.0, DOI [10.5281/zenodo.24704669](https://doi.org
 
 Machine-readable metadata: `CITATION.cff` and `.zenodo.json`.
 
+
+## Version 2.0.0: post-review analyses
+
+Each analysis was frozen as an amendment (with SHA-256 in `research/FREEZE_HASHES_A3*.txt` / `A40.txt`) before its results were computed; see `research/AMENDMENTS.md`.
+
+| Analysis | Plan | Scripts | Results and log |
+|---|---|---|---|
+| JARVIS-DFT ε(ω) spectra: f-sum test, per-entry spread factor, decomposition of the response | A-37 | `scripts/spectra/` | `results/revision/spectra/LOG.md` |
+| Expanded experimental set (121 crystals) | A-38, A-38a | `scripts/expt2/` | `results/revision/experiment/LOG.md` |
+| Measured pressure and temperature coefficients (empirical within-crystal slope) | A-39 | `scripts/empirical/` | `results/revision/empirical/LOG.md`; sources in `results/revision/empirical/data/sources.csv` |
+| DFT strain series design and pilot (GPAW TB09, n = 5 completed crystals) | A-36, A-40, A-40a | `scripts/strain/` | `results/revision/strain/LOG.md` |
+| Local-field (RPA) benchmark scripts (not yet run) | A-36 | `scripts/rpa/` | `results/revision/rpa/LOG.md` |
+| HPC job scripts: 50/100-crystal strain series, HSE06 and BSE subsets | A-36 | `hpc/` (see `hpc/README.md`) | — |
+
+Third-party source files for the experimental set and the empirical coefficients are not redistributed; `data/raw/README.md` and the source tables give their DOIs and URLs. Absolute local paths in run logs were replaced by relative paths or placeholders.
+
 ## Internal files not included
 
 Some documents cite `provenance/` (decision and tool logs) or `paperorchestra/` (manuscript drafting

@@ -1,0 +1,240 @@
+
+  ___ ___ ___ _ _ _  
+ |   |   |_  | | | | 
+ | | | | | . | | | | 
+ |__ |  _|___|_____|  26.11.0
+ |___|_|             
+
+User:   codespace@codespaces-c9f266
+Date:   Fri Dec  4 17:15:04 2026
+Arch:   x86_64
+Pid:    21281
+CWD:    /tmp/a40/repo
+units:  Angstrom and eV
+cores:  1
+OpenMP: False
+
+Versions:
+  Python: 3.13.18
+  ASE:    3.30.0
+  Numpy:  2.5.5
+  Scipy:  1.18.1
+  Libxc:  7.0.0
+
+Paths:
+  gpaw:  /tmp/a40/env/lib/python3.13/site-packages/gpaw
+  _gpaw: /tmp/a40/env/lib/python3.13/site-packages/
+        _gpaw.cpython-313-x86_64-linux-gnu.so
+  ase:   /tmp/a40/env/lib/python3.13/site-packages/ase
+  numpy: /tmp/a40/env/lib/python3.13/site-packages/numpy
+  scipy: /tmp/a40/env/lib/python3.13/site-packages/scipy
+
+Git-hashes:
+
+OMP_NUM_THREADS: 1
+
+Input parameters:
+  convergence: {bands: 64}
+  gpts: [42 42 42]
+  kpts: {gamma: True,
+         size: [8, 8, 8]}
+  maxiter: 300
+  mixer: {backend: pulay,
+          beta: 0.1,
+          method: separate,
+          nmaxold: 5,
+          weight: 50.0}
+  mode: {ecut: 500.0,
+         name: pw}
+  nbands: 72
+  occupations: {name: fermi-dirac,
+                width: 0.001}
+  symmetry: {tolerance: 1e-05}
+  xc: {c: 1.2662492223401853,
+       name: TB09,
+       stencil: 1}
+
+Initialize ...
+
+species:
+  Sr:
+    name:    Strontium
+    id:      5c82a2ed51a870b30d7e02d84231aab6
+    Z:       38.0
+    valence: 10
+    core:    28
+    charge:  0.0  # [|e|]
+    file:    /tmp/a40/env/lib/python3.13/site-packages/gpaw_data/setups/Sr.LDA.gz
+    compensation charges:
+      type: gauss
+      rc: 0.40  # [Å]
+      lmax: 2
+    cutoffs:
+      filter: 2.39  # [Å]
+      core: 1.85  # [Å]
+    projectors
+    | kind |    occ | energy [eV] | rcut [Å] |
+    |------|--------|-------------|----------|
+    |   4s |  2.000 |     -40.901 |    1.291 |
+    |   5s |  2.000 |      -3.641 |    1.291 |
+    |   4p |  6.000 |     -22.864 |    1.291 |
+    |    p |        |       4.348 |    1.291 |
+    |    d |        |       0.000 |    1.254 |
+  
+    Using partial waves for Sr as LCAO basis
+
+  I:
+    name:    Iodine
+    id:      b559721c0c096a7b4c8fc0e0f4de5cf4
+    Z:       53.0
+    valence: 7
+    core:    46
+    charge:  0.0  # [|e|]
+    file:    /tmp/a40/env/lib/python3.13/site-packages/gpaw_data/setups/I.LDA.gz
+    compensation charges:
+      type: gauss
+      rc: 0.37  # [Å]
+      lmax: 2
+    cutoffs:
+      filter: 2.06  # [Å]
+      core: 2.90  # [Å]
+    projectors
+    | kind |    occ | energy [eV] | rcut [Å] |
+    |------|--------|-------------|----------|
+    |   5s |  2.000 |     -17.626 |    1.164 |
+    |   5p |  5.000 |      -7.241 |    1.164 |
+    |    s |        |       9.585 |    1.164 |
+    |    p |        |      19.970 |    1.164 |
+    |    d |        |       0.000 |    1.164 |
+  
+    Using partial waves for I as LCAO basis
+
+  N:
+    name:    Nitrogen
+    id:      c467cdfa1b75f62c8f7a0469921b1cfb
+    Z:       7.0
+    valence: 5
+    core:    2
+    charge:  0.0  # [|e|]
+    file:    /tmp/a40/env/lib/python3.13/site-packages/gpaw_data/setups/N.LDA.gz
+    compensation charges:
+      type: gauss
+      rc: 0.18  # [Å]
+      lmax: 2
+    cutoffs:
+      filter: 1.11  # [Å]
+      core: 0.96  # [Å]
+    projectors
+    | kind |    occ | energy [eV] | rcut [Å] |
+    |------|--------|-------------|----------|
+    |   2s |  2.000 |     -18.420 |    0.603 |
+    |   2p |  3.000 |      -7.237 |    0.529 |
+    |    s |        |       8.791 |    0.603 |
+    |    p |        |      19.974 |    0.529 |
+    |    d |        |       0.000 |    0.577 |
+  
+    Using partial waves for N as LCAO basis
+
+Reference energy: -367647.829799  # eV
+
+Spin-paired calculation
+
+Convergence criteria:
+ Maximum [total energy] change in last 3 cyles: 0.0005 eV / valence electron
+ Maximum integral of absolute [dens]ity residual: 0.0001 electrons / valence electron
+ Maximum integral of absolute [eigenst]ate residual squared: 4e-08 eV^2 / valence electron
+ Maximum number of scf [iter]ations: 300
+ (Square brackets indicate name in SCF output, whereas a 'c' in
+ the SCF output indicates the quantity has converged.)
+
+Symmetries present (total): 12
+
+  ( 1  0  0)  ( 1  0  0)  ( 0  1  0)  ( 0  1  0)  ( 0  0  1)  ( 0  0  1)
+  ( 0  1  0)  ( 0  0  1)  ( 1  0  0)  ( 0  0  1)  ( 1  0  0)  ( 0  1  0)
+  ( 0  0  1)  ( 0  1  0)  ( 0  0  1)  ( 1  0  0)  ( 0  1  0)  ( 1  0  0)
+
+  ( 0  0 -1)  ( 0  0 -1)  ( 0 -1  0)  ( 0 -1  0)  (-1  0  0)  (-1  0  0)
+  ( 0 -1  0)  (-1  0  0)  ( 0  0 -1)  (-1  0  0)  ( 0  0 -1)  ( 0 -1  0)
+  (-1  0  0)  ( 0 -1  0)  (-1  0  0)  ( 0  0 -1)  ( 0 -1  0)  ( 0  0 -1)
+
+512 k-points: 8 x 8 x 8 Monkhorst-Pack grid + [1/16,1/16,1/16]
+65 k-points in the irreducible part of the Brillouin zone
+       k-points in crystal coordinates                weights
+   0:     0.00000000    0.00000000    0.00000000          1/512
+   1:     0.12500000    0.00000000   -0.12500000          6/512
+   2:     0.12500000    0.00000000    0.00000000          6/512
+   3:     0.12500000    0.12500000   -0.12500000          6/512
+   4:     0.12500000    0.12500000    0.00000000          6/512
+   5:     0.12500000    0.12500000    0.12500000          2/512
+   6:     0.25000000   -0.12500000   -0.12500000          6/512
+   7:     0.25000000    0.00000000   -0.25000000          6/512
+   8:     0.25000000    0.00000000   -0.12500000         12/512
+   9:     0.25000000    0.00000000    0.00000000          6/512
+          ...
+  64:     0.50000000    0.50000000    0.50000000          1/512
+
+Wave functions: Plane wave expansion
+  Cutoff energy: 500.000 eV
+  Number of coefficients (min, max): 2536, 2588
+  Pulay-stress correction: 0.000000 eV/Ang^3 (de/decut=0.000000)
+  Using FFTW library
+  ScaLapack parameters: grid=1x1, blocksize=None
+  Wavefunction extrapolation:
+    Improved wavefunction reuse through dual PAW basis 
+
+Occupation numbers: Fermi-Dirac:
+  width: 0.0010  # eV
+ 
+
+Eigensolver
+   Davidson(niter=2) 
+
+Densities:
+  Coarse grid: 42*42*42 grid
+  Fine grid: 84*84*84 grid
+  Total Charge: 0.000000 
+
+Density mixing:
+  Method: separate
+  Backend: pulay
+  Linear mixing parameter: 0.1
+  old densities: 5
+  Width of damping distribution: 1.1
+  Damping of long wavelength oscillations: 50 
+
+Hamiltonian:
+  XC and Coulomb potentials evaluated on a 84*84*84 grid
+  Using the TB09 Exchange-Correlation functional
+  External potential:
+    NoExternalPotential
+ 
+
+XC parameters: TB09 with 1 nearest neighbor stencil
+
+Memory estimate:
+  Process memory now: 483.78 MiB
+  Calculator: 263.60 MiB
+    Density: 24.44 MiB
+      Arrays: 14.70 MiB
+      Localized functions: 4.10 MiB
+      Mixer: 5.65 MiB
+    Hamiltonian: 10.85 MiB
+      Arrays: 9.61 MiB
+      XC: 1.13 MiB
+      Poisson: 0.00 MiB
+      vbar: 0.11 MiB
+    Wavefunctions: 228.30 MiB
+      Arrays psit_nG: 184.81 MiB
+      Eigensolver: 3.83 MiB
+      Projections: 3.71 MiB
+      Projectors: 30.55 MiB
+      PW-descriptor: 5.39 MiB
+
+Total number of cores used: 1
+
+Number of atoms: 4
+Number of atomic orbitals: 18
+Number of bands in calculation: 72
+Number of valence electrons: 32
+Bands to converge: 64
+

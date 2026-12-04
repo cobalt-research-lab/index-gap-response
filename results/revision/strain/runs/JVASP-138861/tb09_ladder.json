@@ -1,0 +1,40 @@
+{
+ "level": "TB09",
+ "kind": "h",
+ "pct": 0.0,
+ "volume": 61.675115232588524,
+ "scf": {
+  "scf_mesh": [
+   9,
+   7,
+   7
+  ],
+  "attempts": [
+   {
+    "mixer": [
+     0.1,
+     5,
+     50.0
+    ],
+    "converged": false,
+    "niter": 301,
+    "t_s": 1979.9484798908234
+   },
+   {
+    "mixer": [
+     0.05,
+     5,
+     100.0
+    ],
+    "converged": false,
+    "niter": 301,
+    "t_s": 2025.2245960235596
+   }
+  ]
+ },
+ "ladder": [],
+ "status": "scf_failed",
+ "jid": "JVASP-138861",
+ "state": "tb09_ladder",
+ "finished_utc": "2026-12-01T08:49:55Z"
+}

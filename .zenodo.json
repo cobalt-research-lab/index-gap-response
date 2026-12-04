@@ -1,14 +1,32 @@
 {
   "upload_type": "software",
-  "title": "index-gap-response: code and data for 'Within-crystal and cross-material contributions to the computed refractive index–band gap trade-off'",
-  "description": "<p>Analysis code (Python package <code>pennresp</code> and scripts), the frozen v1.0 study protocol with its amendments, run outputs, tables, figure source data and figures for the paper <em>Within-crystal and cross-material contributions to the computed refractive index–band gap trade-off</em> (in preparation for npj Computational Materials).</p><p>The study uses same-structure OptB88vdW and TB-mBJ calculations from JARVIS-DFT to measure how the computed electronic permittivity of a crystal responds to a band-gap change at fixed structure and composition, separates this within-crystal response from the cross-material (Moss-type) refractive index–band gap trade-off, and tests the transfer to measured refractive indices from the refractiveindex.info database. Code: MIT licence. Derived data and results: CC BY 4.0 (see DATA_LICENSE.md). Raw JARVIS-DFT and refractiveindex.info inputs are restored with <code>scripts/fetch_data.sh</code>.</p>",
+  "title": "index-gap-response: code and data for 'Electronic permittivity falls less steeply with band gap within a crystal than across materials'",
+  "description": "<p>Analysis code (Python package <code>pennresp</code> and scripts), the frozen v1.0 study protocol with its amendments, run outputs, tables, figure source data and figures for the paper <em>Within-crystal and cross-material contributions to the computed refractive index–band gap trade-off</em> (in preparation for npj Computational Materials).</p><p>The study uses same-structure OptB88vdW and TB-mBJ calculations from JARVIS-DFT to measure how the computed electronic permittivity of a crystal responds to a band-gap change at fixed structure and composition, separates this within-crystal response from the cross-material (Moss-type) refractive index–band gap trade-off, and tests the transfer to measured refractive indices from the refractiveindex.info database. Code: MIT licence. Derived data and results: CC BY 4.0 (see DATA_LICENSE.md). Raw JARVIS-DFT and refractiveindex.info inputs are restored with <code>scripts/fetch_data.sh</code>.</p> Version 2.0.0 adds the post-review analyses: JARVIS-DFT dielectric spectra (A-37), an expanded 121-crystal experimental set (A-38/A-38a), measured pressure and temperature coefficients (A-39), and a DFT strain pilot with HPC job scripts (A-36/A-40/A-40a).",
   "creators": [
-    {"name": "Karavadi, Aneesh", "affiliation": "Texas Academy of Mathematics and Science, University of North Texas, Denton, TX, USA"},
-    {"name": "Samuel, Ryan Laiju", "affiliation": "Texas Academy of Mathematics and Science, University of North Texas, Denton, TX, USA"},
-    {"name": "Padalkar, Soham", "affiliation": "Texas Academy of Mathematics and Science, University of North Texas, Denton, TX, USA"},
-    {"name": "Babel, Ridham", "affiliation": "Texas Academy of Mathematics and Science, University of North Texas, Denton, TX, USA"},
-    {"name": "Adudodla, Varish", "affiliation": "Texas Academy of Mathematics and Science, University of North Texas, Denton, TX, USA"},
-    {"name": "Boddu, Anish", "affiliation": "Texas Academy of Mathematics and Science, University of North Texas, Denton, TX, USA"}
+    {
+      "name": "Karavadi, Aneesh",
+      "affiliation": "Texas Academy of Mathematics and Science, University of North Texas, Denton, TX, USA"
+    },
+    {
+      "name": "Samuel, Ryan Laiju",
+      "affiliation": "Texas Academy of Mathematics and Science, University of North Texas, Denton, TX, USA"
+    },
+    {
+      "name": "Padalkar, Soham",
+      "affiliation": "Texas Academy of Mathematics and Science, University of North Texas, Denton, TX, USA"
+    },
+    {
+      "name": "Babel, Ridham",
+      "affiliation": "Texas Academy of Mathematics and Science, University of North Texas, Denton, TX, USA"
+    },
+    {
+      "name": "Adudodla, Varish",
+      "affiliation": "Texas Academy of Mathematics and Science, University of North Texas, Denton, TX, USA"
+    },
+    {
+      "name": "Boddu, Anish",
+      "affiliation": "Texas Academy of Mathematics and Science, University of North Texas, Denton, TX, USA"
+    }
   ],
   "license": "MIT",
   "keywords": [
@@ -22,7 +40,7 @@
     "JARVIS-DFT",
     "materials informatics"
   ],
-  "version": "1.0.0",
+  "version": "2.0.0",
   "access_right": "open",
   "notes": "Aneesh Karavadi and Ryan Laiju Samuel contributed equally. Derived data and results are released under CC BY 4.0 (DATA_LICENSE.md)."
 }

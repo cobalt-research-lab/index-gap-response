@@ -1,0 +1,19 @@
+# A-38 freeze record (experimental set expansion). Written before any A-38 result was computed.
+frozen_utc: 2026-12-01T07:26:33Z
+sha256  research/AMENDMENT_A38_experimental_expansion.md
+1a23ae35beee30a6048a90e726283e245d723abfa2a4d4379d703810d5d80b16  research/AMENDMENT_A38_experimental_expansion.md
+# source files at freeze time
+3943486f39c86f52ca691705e97e3807988e9c4efd65799350c7300540b7101e  data/raw/expt2_sources/shannon2017/AM-17-96144.zip
+3bb8543132986a080133000474db6a873e0f075bf38f99bb851dcd3555de67d4  data/raw/expt2_sources/shannon2017/6144Table.xlsx
+fa842e914653eba30d91ede58fd46f1b347c0fdcb0f2129c6f2e8644e9325e75  data/raw/expt2_sources/shannon2017/6144TableNotes.pdf
+7bc80e223ce11030875b7892dad592afb8d5653e6fb2eda725439c1814fbf9c9  data/raw/expt2_sources/nezamabadi2025/ejm-37-889-2025-t01.xlsx
+e4069258d2de16f323a71428cc711315d06928c1c4672ecb1b320855b34f35b2  data/raw/expt2_sources/nezamabadi2025/ejm-37-889-2025-t02.xlsx
+f40f129666111e61c74c82e6d4aacc7bc55514bc3ca52175969d29b3c23b1ba7  data/raw/expt2_sources/nezamabadi2025/ejm-37-889-2025-t03.xlsx
+9317e51e5dd75652c58ed6d1c972946f50578726122458139e334ae19e4d11df  data/raw/expt2_sources/nezamabadi2025/ejm-37-889-2025-t04.xlsx
+fcfe11b5e12a7e6a9c82566027c6e4cc2b8011c1c06cf66959f8b4c5154b5c3d  data/raw/refractiveindex_info/rii-db-e6d15e364f70de1cad8a96a20f75689f2fba8b21.tar.gz
+783e7d1461eb83b00b2f2942da4b95fda5e58a0d1ae26b581c24cf8a82ca75b2  data/raw/matbench_expt_gap/matbench_expt_gap.json.gz
+d300533b161a1846f6577bca3eba72c8d343f82ce2213370df4bdbab15509f53  results/raw/run_20261201T022312Z/01_build/analysis_table.csv.gz
+
+# A-38a addendum (post-freeze, pre-results)
+frozen_utc: 2026-12-01T07:30:49Z
+842ab3aa0008cee3600192478e1081a885bb9d90c9b418f984b5a4746e0690d1  research/AMENDMENT_A38a_matching_addendum.md

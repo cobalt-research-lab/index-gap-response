@@ -1,0 +1,12 @@
+# A-36 freeze, computed 2026-12-01T07:43:06Z (before any production strain result)
+458bc3c260f95c64311c39233b4a07d3f9f8f96d0a84e215f1cb0ee317608be5  research/AMENDMENT_A36_strain_design.md
+41c4a923dbc0818806d15e5c6055662a42b8d2050d4fec506c4eeb09ecd350ee  results/revision/strain/inputs/sample_A36.csv
+2874b0ae888d148ce5178eb8fbccdad40af0d6dcafc7b01ee679acad87a10fee  scripts/strain/common.py
+e521ddf5f460554f2748ee9ce44ce8d2bad1bd7c8dabdea443316d82bc5d0065  scripts/strain/run_crystal.py
+39e91fb63cfd74ff006c4738f572fdf057635dad0e48b6c5ea74cd743c3e40f7  scripts/strain/select_crystals.py
+11a80c4a1cbda41e93f7430ccd4ff7cbe1e5cb53eb518b99b7c86842e6a78f54  scripts/strain/analyze.py
+70834d027c7ae877931405bc15e8cbcefe2d0c72ce0949bbee74f1803cf87e48  scripts/strain/driver.py
+# post hoc 2026-12-01T16:25Z: e521ddf5f460554f2748ee9ce44ce8d2bad1bd7c8dabdea443316d82bc5d0065  results/revision/strain/run_crystal_v1_frozen.py.txt
+# post hoc 2026-12-01T16:25Z: 70834d027c7ae877931405bc15e8cbcefe2d0c72ce0949bbee74f1803cf87e48  results/revision/strain/driver_v1_frozen.py.txt
+# post hoc 2026-12-01T16:25Z: f2bd0701cfce562d1edc11cccb93309ebad865c7aec7829758c811a2a81c0cab  scripts/strain/run_crystal.py
+# post hoc 2026-12-01T16:25Z: 8edac0918ba8ca47486e78e53d340386085bd40bc05959ce4066f9b1dea09e7c  scripts/strain/driver.py

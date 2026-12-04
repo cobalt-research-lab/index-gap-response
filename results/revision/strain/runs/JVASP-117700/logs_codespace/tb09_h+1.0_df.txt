@@ -1,0 +1,108 @@
+Using integrator: PointIntegrator
+NonLinearFrequencyDescriptor(from 0.000 to 41.774 eV, 766 points)
+Nonperiodic BCs:  [False False False]
+Using integrator: PointIntegrator
+NonLinearFrequencyDescriptor(from 0.000 to 41.774 eV, 766 points)
+Nonperiodic BCs:  [False False False]
+
+Fri Dec  4 16:37:09 2026
+Calculating chi0 body with:
+    Ground state adapter containing:
+    Number of spins: 1
+    Number of kpoints: 810
+    Number of irreducible kpoints: 406
+    Number of completely occupied states: 8
+    Number of partially occupied states: 8
+    Occupied states memory: 2.1357421875 M / cpu
+
+    Linear response parametrization:
+    q_c: [0.0, 0.0, 0.0]
+    Number of frequency points: 766
+    Planewave cutoff: 5.0
+    Number of bands: 32
+    Number of planewaves: 1
+    Broadening (eta): 0.1
+    comm.size: 1
+    kncomm.size: 1
+    blockcomm.size: 1
+
+    Memory estimate of potentially large arrays:
+        chi0_wGG: 0.011688232421875 M / cpu
+        Memory usage before allocation: 990.86328125 M / cpu
+Integrating chi0 body.
+
+Symmetries of q_c:
+    Direct symmetries (Uq -> q): 1
+    Indirect symmetries (TUq -> q): 1
+In total 2 allowed symmetries.
+
+  ( 1  0  0)  (-1  0  0)
+  ( 0  1  0)  ( 0 -1  0)
+  ( 0  0  1)  ( 0  0 -1)
+
+406 groups of equivalent kpoints. 49.876543209876544% reduction.
+
+Integral kind: spectral function
+31.813515186309814s |----------------------------------------| Time: 31.448s
+
+Fri Dec  4 16:37:41 2026
+Calculating chi0 optical extensions with:
+    Ground state adapter containing:
+    Number of spins: 1
+    Number of kpoints: 810
+    Number of irreducible kpoints: 406
+    Number of completely occupied states: 8
+    Number of partially occupied states: 8
+    Occupied states memory: 2.1357421875 M / cpu
+
+    Linear response parametrization:
+    Number of frequency points: 766
+    Planewave cutoff: 5.0
+    Number of bands: 32
+    Number of planewaves: 1
+    Broadening (eta): 0.1
+Integrating chi0 head and wings.
+
+Symmetries of q_c:
+    Direct symmetries (Uq -> q): 1
+    Indirect symmetries (TUq -> q): 1
+In total 2 allowed symmetries.
+
+  ( 1  0  0)  (-1  0  0)
+  ( 0  1  0)  ( 0 -1  0)
+  ( 0  0  1)  ( 0  0 -1)
+
+406 groups of equivalent kpoints. 49.876543209876544% reduction.
+
+Integral kind: spectral function wings
+53.67755699157715s |----------------------------------------| Time: 41.524s
+
+Finished calculating chi0
+
+Timing:                             incl.     excl.
+----------------------------------------------------------
+Get eigenvalues:                    0.159     0.159   0.2% |
+Get kpoints:                        0.016     0.016   0.0% |
+Get matrix element:                68.553     0.288   0.4% |
+ Get kpoint pair:                  10.409     0.086   0.1% |
+  fft indices:                      0.061     0.061   0.1% |
+  get k-points:                    10.262     0.007   0.0% |
+   Get a k-point:                  10.255     0.088   0.1% |
+    Load projections:               0.719     0.719   1.0% |
+    load wfs:                       9.448     9.448  12.8% |----|
+ get_optical_pair_density_head:     8.555     0.204   0.3% |
+  Optical limit:                    8.351     3.786   5.1% |-|
+   Derivatives:                     4.565     4.565   6.2% |-|
+ get_pair_density:                 49.301     0.040   0.1% |
+  conj:                             0.166     0.166   0.2% |
+  paw:                             49.095     0.249   0.3% |
+   Calculate pair-densities:       48.846     3.659   5.0% |-|
+    fft:                           45.097    45.097  61.3% |------------------------|
+    gemm:                           0.090     0.090   0.1% |
+Hilbert transform:                  0.230     0.230   0.3% |
+symmetrize_wGG:                     0.008     0.008   0.0% |
+Other:                              4.608     4.608   6.3% |--|
+----------------------------------------------------------
+Total:                                       73.573 100.0%
+
+Fri Dec  4 16:38:22 2026

@@ -1,0 +1,446 @@
+{
+ "plan": "research/AMENDMENT_A39_empirical_within.md",
+ "seed": 20261204,
+ "n_boot": 4000,
+ "reference": {
+  "beta_exp": [
+   -1.162,
+   -1.577,
+   -0.8
+  ],
+  "beta_MBJ": [
+   -1.027,
+   -1.22,
+   -0.77
+  ],
+  "beta_B": [
+   -0.926,
+   -0.949,
+   -0.901
+  ],
+  "beta_W": [
+   -0.569,
+   -0.593,
+   -0.546
+  ]
+ },
+ "pressure_raw": {
+  "N": 8,
+  "crystals": [
+   "GaAs",
+   "Ge",
+   "Si",
+   "ZnO",
+   "GaN",
+   "AlN",
+   "diamond",
+   "ZnSe"
+  ],
+  "through_origin": -0.19675677192752997,
+  "N_ratio": 7,
+  "median_ratio": -0.24096802349955948,
+  "through_origin_ci95": [
+   -0.3030686710577409,
+   -0.10674891443485678
+  ],
+  "median_ratio_ci95": [
+   -0.5584658685515869,
+   -0.11239229536712138
+  ],
+  "loo_range": [
+   -0.27505621962440113,
+   -0.1272456663955106
+  ],
+  "decision": "weaker than beta_exp (CI wholly above -0.800); vs beta_B: weaker (L > -0.901); beta_W=-0.569 outside CI",
+  "diff_vs_beta_exp_approx": [
+   0.96524322807247,
+   0.5645343415848889,
+   1.365952114560051
+  ],
+  "diff_vs_beta_B_approx": [
+   0.7292432280724701,
+   0.6281919454971504,
+   0.8302945106477898
+  ]
+ },
+ "pressure_corr": {
+  "N": 8,
+  "crystals": [
+   "GaAs",
+   "Ge",
+   "Si",
+   "ZnO",
+   "GaN",
+   "AlN",
+   "diamond",
+   "ZnSe"
+  ],
+  "through_origin": -0.37720212540572834,
+  "N_ratio": 7,
+  "median_ratio": -0.6838820213945186,
+  "through_origin_ci95": [
+   -0.6405507482170556,
+   -0.24178921131486347
+  ],
+  "median_ratio_ci95": [
+   -0.9248374925829715,
+   -0.27563857048338475
+  ],
+  "loo_range": [
+   -0.48474500232700096,
+   -0.30991726181671325
+  ],
+  "decision": "weaker than beta_exp (CI wholly above -0.800); vs beta_B: weaker (L > -0.901); beta_W=-0.569 inside CI",
+  "diff_vs_beta_exp_approx": [
+   0.7847978745942716,
+   0.3481230060385583,
+   1.221472743149985
+  ],
+  "diff_vs_beta_B_approx": [
+   0.5487978745942717,
+   0.3479778287120202,
+   0.7496179204765231
+  ]
+ },
+ "temperature_raw": {
+  "N": 8,
+  "crystals": [
+   "Si",
+   "Ge",
+   "GaAs",
+   "InP",
+   "CdTe",
+   "ZnSe",
+   "ZnS",
+   "GaN"
+  ],
+  "through_origin": -0.3518589964832327,
+  "N_ratio": 8,
+  "median_ratio": -0.36795249615957704,
+  "through_origin_ci95": [
+   -0.4200023810367726,
+   -0.26597192279837784
+  ],
+  "median_ratio_ci95": [
+   -0.45743604983478164,
+   -0.2279361612141541
+  ],
+  "loo_range": [
+   -0.3671784111600837,
+   -0.33113433405056963
+  ],
+  "decision": "weaker than beta_exp (CI wholly above -0.800); vs beta_B: weaker (L > -0.901); beta_W=-0.569 outside CI",
+  "diff_vs_beta_exp_approx": [
+   0.8101410035167672,
+   0.4140809127271467,
+   1.2062010943063877
+  ],
+  "diff_vs_beta_B_approx": [
+   0.5741410035167673,
+   0.49347288393856925,
+   0.6548091230949654
+  ]
+ },
+ "temperature_corr": {
+  "N": 7,
+  "crystals": [
+   "Si",
+   "Ge",
+   "GaAs",
+   "CdTe",
+   "ZnSe",
+   "ZnS",
+   "GaN"
+  ],
+  "through_origin": -0.3793274045337624,
+  "N_ratio": 7,
+  "median_ratio": -0.4080765083911117,
+  "through_origin_ci95": [
+   -0.42234273377379783,
+   -0.3165201565364014
+  ],
+  "median_ratio_ci95": [
+   -0.512175620646335,
+   -0.3092310728465609
+  ],
+  "loo_range": [
+   -0.3919594741051394,
+   -0.352159263935514
+  ],
+  "decision": "weaker than beta_exp (CI wholly above -0.800); vs beta_B: weaker (L > -0.901); beta_W=-0.569 outside CI",
+  "diff_vs_beta_exp_approx": [
+   0.7826725954662375,
+   0.3905860559583233,
+   1.1747591349741517
+  ],
+  "diff_vs_beta_B_approx": [
+   0.5466725954662377,
+   0.4885726431143538,
+   0.6047725478181216
+  ]
+ },
+ "pressure_sensitivity": {
+  "S_direct_gap_only (drop Si, Ge, diamond)": {
+   "raw": {
+    "N": 5,
+    "crystals": [
+     "GaAs",
+     "ZnO",
+     "GaN",
+     "AlN",
+     "ZnSe"
+    ],
+    "through_origin": -0.1333635864608135,
+    "N_ratio": 5,
+    "median_ratio": -0.24096802349955948,
+    "through_origin_ci95": [
+     -0.5199175687089772,
+     -0.12234264695312563
+    ],
+    "median_ratio_ci95": [
+     -0.5985021606707147,
+     -0.11239229536712138
+    ],
+    "loo_range": [
+     -0.21179627739325504,
+     -0.12583186091625898
+    ]
+   },
+   "corr": {
+    "N": 5,
+    "crystals": [
+     "GaAs",
+     "ZnO",
+     "GaN",
+     "AlN",
+     "ZnSe"
+    ],
+    "through_origin": -0.33438234135344386,
+    "N_ratio": 5,
+    "median_ratio": -0.8279456717016975,
+    "through_origin_ci95": [
+     -1.0476673189926065,
+     -0.28271499736968375
+    ],
+    "median_ratio_ci95": [
+     -1.489281925345314,
+     -0.27563857048338475
+    ],
+    "loo_range": [
+     -0.770987477494767,
+     -0.30097102541290394
+    ]
+   }
+  },
+  "S_dir (Ge direct E0; Si, diamond dropped: no direct-gap coefficient)": {
+   "raw": {
+    "N": 6,
+    "crystals": [
+     "GaAs",
+     "Ge",
+     "ZnO",
+     "GaN",
+     "AlN",
+     "ZnSe"
+    ],
+    "through_origin": -0.14731697825212542,
+    "N_ratio": 6,
+    "median_ratio": -0.19676171822710156,
+    "through_origin_ci95": [
+     -0.27560170484195734,
+     -0.12386618472892237
+    ],
+    "median_ratio_ci95": [
+     -0.5784840146111507,
+     -0.1176015118898181
+    ],
+    "loo_range": [
+     -0.15508049940788382,
+     -0.1333635864608135
+    ]
+   },
+   "corr": {
+    "N": 6,
+    "crystals": [
+     "GaAs",
+     "Ge",
+     "ZnO",
+     "GaN",
+     "AlN",
+     "ZnSe"
+    ],
+    "through_origin": -0.2679808319021637,
+    "N_ratio": 6,
+    "median_ratio": -0.7559138465481081,
+    "through_origin_ci95": [
+     -0.8213443425101558,
+     -0.24763608637392018
+    ],
+    "median_ratio_ci95": [
+     -1.2070597089641428,
+     -0.25934534927707165
+    ],
+    "loo_range": [
+     -0.33438234135344386,
+     -0.2578337832469022
+    ]
+   }
+  },
+  "S_Si_Cardona1959": {
+   "raw": {
+    "N": 8,
+    "crystals": [
+     "GaAs",
+     "Ge",
+     "Si",
+     "ZnO",
+     "GaN",
+     "AlN",
+     "diamond",
+     "ZnSe"
+    ],
+    "through_origin": -0.19314849908552348,
+    "N_ratio": 7,
+    "median_ratio": -0.24096802349955948,
+    "through_origin_ci95": [
+     -0.3015953715979213,
+     -0.05501660429523323
+    ],
+    "median_ratio_ci95": [
+     -0.5584658685515869,
+     -0.11239229536712138
+    ],
+    "loo_range": [
+     -0.2676272451296909,
+     -0.12117666371314323
+    ]
+   },
+   "corr": {
+    "N": 8,
+    "crystals": [
+     "GaAs",
+     "Ge",
+     "Si",
+     "ZnO",
+     "GaN",
+     "AlN",
+     "diamond",
+     "ZnSe"
+    ],
+    "through_origin": -0.37359385256372185,
+    "N_ratio": 7,
+    "median_ratio": -0.6838820213945186,
+    "through_origin_ci95": [
+     -0.6006908800612151,
+     -0.22785675926981222
+    ],
+    "median_ratio_ci95": [
+     -0.9248374925829715,
+     -0.27563857048338475
+    ],
+    "loo_range": [
+     -0.4773160278322907,
+     -0.3038482591343459
+    ]
+   }
+  },
+  "S_no_polar_IR_ZnSe": {
+   "raw": {
+    "N": 7,
+    "crystals": [
+     "GaAs",
+     "Ge",
+     "Si",
+     "ZnO",
+     "GaN",
+     "AlN",
+     "diamond"
+    ],
+    "through_origin": -0.20128247607209407,
+    "N_ratio": 6,
+    "median_ratio": -0.2698259432021965,
+    "through_origin_ci95": [
+     -0.35172456342749125,
+     -0.11071811720023099
+    ],
+    "median_ratio_ci95": [
+     -0.5784840146111507,
+     0.04030103926927939
+    ],
+    "loo_range": [
+     -0.2941040194010216,
+     -0.1286367578262339
+    ]
+   },
+   "corr": {
+    "N": 7,
+    "crystals": [
+     "GaAs",
+     "Ge",
+     "Si",
+     "ZnO",
+     "GaN",
+     "AlN",
+     "diamond"
+    ],
+    "through_origin": -0.36075038489931827,
+    "N_ratio": 6,
+    "median_ratio": -0.6519052274107535,
+    "through_origin_ci95": [
+     -0.5225630241994103,
+     -0.0073011848775523325
+    ],
+    "median_ratio_ci95": [
+     -1.2070597089641428,
+     0.3655371399446564
+    ],
+    "loo_range": [
+     -0.4614262358295711,
+     -0.2748936182648965
+    ]
+   }
+  }
+ },
+ "pressure_per_crystal_Penn_gap": {
+  "GaAs": {
+   "dlnEP_dP": 0.011976020648588442,
+   "dlnEg_dP": 0.08689655172413793,
+   "ratio_dlnEP_over_dlnEg": 0.13781928524169237
+  },
+  "Ge": {
+   "dlnEP_dP": 0.01835786984804106,
+   "dlnEg_dP": 0.07715582450832072,
+   "ratio_dlnEP_over_dlnEg": 0.23793239155990475
+  },
+  "Si": {
+   "dlnEP_dP": 0.006393987022637403,
+   "dlnEg_dP": -0.012702702702702701,
+   "ratio_dlnEP_over_dlnEg": -0.5033564251863488
+  },
+  "ZnO": {
+   "dlnEP_dP": 0.005445881667307492,
+   "dlnEg_dP": 0.007313432835820896,
+   "ratio_dlnEP_over_dlnEg": 0.744640962672657
+  },
+  "GaN": {
+   "dlnEP_dP": 0.0056472377865685874,
+   "dlnEg_dP": 0.012212389380530974,
+   "ratio_dlnEP_over_dlnEg": 0.46241874629148577
+  },
+  "AlN": {
+   "dlnEP_dP": 0.0033583889001145015,
+   "dlnEg_dP": 0.008112582781456953,
+   "ratio_dlnEP_over_dlnEg": 0.41397283585084876
+  },
+  "diamond": {
+   "dlnEP_dP": 0.0017049494580284692,
+   "dlnEg_dP": 0.0009140767824497259,
+   "ratio_dlnEP_over_dlnEg": 1.865214707083145
+  },
+  "ZnSe": {
+   "dlnEP_dP": 0.00934894898161046,
+   "dlnEg_dP": 0.027340823970037453,
+   "ratio_dlnEP_over_dlnEg": 0.3419410106972593
+  }
+ }
+}

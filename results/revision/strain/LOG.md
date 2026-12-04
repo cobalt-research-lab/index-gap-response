@@ -1,0 +1,61 @@
+# A-36 strain study: log
+
+Style: every number with its result file. Paths relative to `commsmat-research/`. Status as of 2026-12-01T07:50Z.
+
+## Status (resume note)
+- **Design frozen** 2026-12-01T07:43:06Z: `research/AMENDMENT_A36_strain_design.md`, SHA-256 458bc3c260f95c64311c39233b4a07d3f9f8f96d0a84e215f1cb0ee317608be5 (all hashes: `research/FREEZE_HASHES_A36.txt`, including the sample CSV and the scripts).
+- **Production running** in the background since 07:43Z: `python3 scripts/strain/driver.py --ncores 7` (stdout `results/revision/strain/driver_stdout.txt`, events `results/revision/strain/driver_log.jsonl`). It runs the 50 crystals, replaces exclusions from the reserve, then the 15-crystal local-field benchmark, and updates `review/progress.d/strain.json` and `rpa.json`. No production number has been looked at yet.
+- **To resume after an interruption:** rerun the same command; finished states (one JSON each in `results/revision/strain/runs/<JID>/`) are skipped. Kill with `pkill -f strain/driver.py; pkill -f run_crystal.py`.
+- **When it finishes:** `python3 scripts/strain/analyze.py` (writes `results/revision/strain/analysis/*.csv`), then `python3 scripts/strain/figures.py` (`results/revision/strain/figures/`), then fill the Results section below from those CSVs.
+- **HPC:** `hpc/` (README with core-hour estimates); nothing submitted.
+
+## Environment
+- GPAW 26.11.0 + libxc 7.0.0 relocated from the scratchpad to `.gpaw_env/` (216 MB; spglib 2.8.0 added, +6 MB). Hard-coded paths fixed (scripts, activate files, direct_url.json; `_gpaw` rpath via install_name_tool, debug map stripped, ad-hoc re-signed); no file references the old path. `.gitignore` excludes `.gpaw_env/`. Scratch env deleted.
+- Check: Si TB09 8³, 36 bands: c 1.1346920264559, gap 1.3053490414 eV, ε 10.7470716490 vs feasibility 1.1346920264729, 1.3053490414, 10.7470716493 [`results/revision/strain/env_check/`].
+
+## Pre-freeze findings (non-production)
+- JARVIS coordinates are rounded: GPAW (tolerance 1e-7) found 1 symmetry operation for wurtzite AlN (304 irreducible k-points of 600). Fixed in the frozen design by spglib refinement + exact projection (§2 of A-36).
+- The GPAW response code requires symmorphic operations (non-symmorphic run failed with an assertion); its atom-mapping check needs positions exact to 1e-6, which ASE `refine_symmetry` alone did not give (AlN run failed); hence the exact group-average projection.
+- Timing pilot (AlN, TiO2, TB09 0 %, c self-consistent): AlN SCF needed 122 iterations (~1.8 s each, 72 irreducible k-points, with other jobs running). Pilots were stopped before their ladders finished, to start production; no pilot ε or gap was used.
+- Cost: about 1 h per ≤ 6-atom crystal (estimate), so 50 crystals + LF ≈ 7–10 h wall on 7 cores, longer than the brief's "few hours".
+
+## Post-hoc changes (after production started; logged per A-36 header)
+Made 2026-12-01T16:20Z after 36 primary states existed. No production ε or gap value was inspected to make them; only tracebacks and timing fields. Completed state files are untouched. Frozen copies of the changed scripts: `results/revision/strain/run_crystal_v1_frozen.py.txt`, `driver_v1_frozen.py.txt` (hashes in `research/FREEZE_HASHES_A36.txt`).
+- **P-1 (bug, would hit every crystal):** `gpaw.GPAW` returns the new `ASECalculator` for PBE (TB09 forces the legacy code), which has no `.scf`; the bookkeeping line crashed right after every successful PBE SCF. JVASP-3690 and JVASP-36531 failed this way after finishing all 9 TB09 states [`runs/JVASP-3690/ERROR_primary_v1.json`, `runs/JVASP-36531/ERROR_primary_v1.json`]. Fix: the legacy `gpaw.calculator.GPAW` for all functionals. Verified on Si (PBE and TB09 SCF + IPA run through). The 7 processes running at the fix still use the old code and will fail at their PBE step; the new driver retries them once with the fixed code, resuming from their saved states.
+- **P-2 (numerical):** JVASP-37015 (K2O) TB09 SCF diverged (energy −1.2×10⁸ eV at iteration 27), then GPAW's occupation root-finder raised an AssertionError, which the frozen code treated as a code error, so the fallback mixer was never tried [`runs/JVASP-37015/ERROR_primary_v1.json`, `logs/tb09_ladder_scf0.txt`]. Fix: an assertion, floating-point or linear-algebra error inside the SCF counts as non-convergence, so the fallback mixer runs; exclusion only if both fail (the frozen rule).
+- **P-3 (procedure):** the frozen driver replaced crystals after *code* errors. Because the errors were my bugs, the three errored crystals are retried once (resuming), and later code errors are retried once before replacement. The replacements already drawn for them (JVASP-8115 for 37015, JVASP-118598 for 3690, JVASP-65769 for 36531) keep running; the primary analysis uses the frozen 50 plus replacements for genuine exclusions only, and the three code-error replacements enter a labelled sensitivity analysis. (The three `retry` lines in `driver_log.jsonl` were written by hand at 16:21Z with a placeholder time stamp of 16:30Z.)
+
+## Exclusions so far (frozen rule: TB09 SCF not converged in 300 iterations with either mixer)
+- JVASP-138862 (Na3OF, P_L), JVASP-138861 (NaOF, P_L), JVASP-121176 (AlNO2, P_L): 301 + 301 iterations without convergence [`runs/<JID>/tb09_ladder.json`, `EXCLUDED.json`]; replaced by JVASP-121071, JVASP-38507, JVASP-4183 [`driver_log.jsonl`]. Three of the first nine crystals failed the c-self-consistent TB09 SCF: a much higher failure rate than the feasibility pilots suggested.
+
+## Measured cost (2026-12-01T16:19Z; 7 single-thread jobs plus other agents' jobs on the Mac)
+From the `t_*` fields of the state JSONs in `results/revision/strain/runs/`:
+- 28 strained TB09 states: median 509 s, mean 1,435 s, range 65 s (JVASP-3690, 5 atoms, H3KMg) to 7,902 s (JVASP-51015, HKO). SCF alone: 39–5,850 s; one +3 % SCF took 502 iterations (JVASP-35159). The non-SCF + IPA step took 26–7,599 s.
+- TB09 0 % ladder (c self-consistent SCF + 2–3 meshes): 325–6,654 s; SCF 68–184 iterations (552–2,083 s). Eight of eight finished ladders converged ε to 0.02 at the 2nd or 3rd mesh.
+- Failed SCFs cost 674–4,407 s per mixer before exclusion.
+- Per complete crystal (12 states): about 5–8 h single-core (estimate from the above), so about 300–500 core-h for 50 crystals plus ~30 % replacements.
+- **Mac ETA:** 36/600 primary states in 8.5 h. At 7 jobs this is about 2.5–3.5 days more for the 50-crystal series (estimate), plus about 0.5 day for the local-field benchmark. Feasibility's 1–4 min per state (2-atom Si/MgO) underestimated these 3–6-atom, low-symmetry cells by one to two orders of magnitude. HPC handoff: `hpc/README.md`.
+
+## Results
+No production estimand has been computed (analysis waits for complete crystals). JVASP-3690 and JVASP-36531 have all 9 TB09 states, which were not inspected.
+
+## Local run stopped (2026-12-01, ~16:55 UTC)
+All local DFT (strain driver, 7 workers; RPA driver, 3 workers) was stopped because the Mac overheated (the user saw 98 °C). The 56 finished state files under runs/ are kept. States that were in progress are lost and will be recomputed. Resume on HPC with hpc/strain_resume_node.slurm (see hpc/README.md, "HPC handoff"); it reuses runs/ and driver_log.jsonl. The driver fixes P-1 to P-3 are in place for every new dispatch.
+
+## A-40 partial results (2026-12-04, Codespaces; partial A-36, n = 5; not the frozen 50-crystal test)
+- **Freeze:** `research/AMENDMENT_A40_time_limited_completion.md` frozen 2026-12-04T15:59:14Z, SHA-256 9bdb4db8ad644606eb3a6ed8a45035474a280eee70e47b36febc48c1c32735e0; addendum `research/AMENDMENT_A40a_cutoff.md` (cutoff moved 14:00 → 11:15 CST at the user's deadline) frozen 16:40:03Z, SHA-256 bf253a073d6d6a3e452d8ab1aa332ce5ecf34cd4d0b5486093fc5745e4f75e43. Both before any estimand. All hashes: `research/FREEZE_HASHES_A40.txt`. Post hoc (16:41Z, before any estimand): `scripts/strain/analyze_a40.py` given the A-40a pilot branch for n < 3 (unused, n = 5).
+- **Compute:** 2 GitHub Codespaces (standardLinux32gb, 4 vCPU AMD EPYC 7763, 16 GB), 4 single-thread workers each, 16:07–17:15Z. Created 15:59:45Z, stopped and deleted 17:15:57Z; `gh codespace list` empty afterwards. Billed ≈ 2 × 4 cores × 1.27 h ≈ 10 core-h of the user's included quota (paid by the personal account per `gh`). The org `cobalt-research-lab` has a $0 Codespaces budget with usage blocked; the personal-account budget could not be read (needs the `user` scope; not requested). Nothing pushed to the public repo; files copied with `gh codespace cp`.
+- **Environment (codespace):** conda-forge python 3.13.18, libxc 7.0.0, fftw 3.3.11, openblas 0.3.34; pip numpy 2.5.5, scipy 1.18.1, ase 3.30.0, spglib 2.8.0, gpaw-data 1.2.1 (setups), pybind11 3.1.0; GPAW 26.11.0 built from source (no MPI).
+- **Validation gate: passed.** JVASP-3690 `tb09_h+0.0` recomputed from scratch (TB09 ladder, c self-consistent): ε∞ 2.568942 vs Mac 2.568903 (rel. +1.5e-5), E_g 5.169312 vs 5.169460 eV (−2.9e-5), E_g,dir −1.8e-5, c −8e-6, same mesh 7³ chosen [`results/revision/strain/a40_validation_gate.json`]. Limit was 3e-3.
+- **States:** 12 of the 29 missing states finished (5 PBE runs, 7 TB09 hydrostatic states; 17 JSON files incl. the pbe_ladder files) and were copied back without overwriting (each JSON has `host: "codespace"`; list with codespace names in `results/revision/strain/a40_codespace_manifest.jsonl`; codespace GPAW logs in `runs/<JID>/logs_codespace/`). Deviation: at 16:40Z (after A-40a) the JVASP-35159 PBE ladder was killed to free a worker for JVASP-51015 h+1 so that 51015 could finish before the cutoff; abandoned at the cutoff: JVASP-35159 (4 TB09 states + PBE), JVASP-56283 and JVASP-133773 (5 TB09 + PBE each).
+- **Analysable crystals (n = 5, all PBE-valid):** JVASP-3690 (KMgH3), JVASP-36531 (HfZnN2), JVASP-117700 (BeS), JVASP-36650 (MgSiN2), JVASP-51015 (KHO). None excluded under the frozen rule. 40 states used: 28 Mac, 12 codespace [`analysis_a40/crystals.csv`, `analysis_a40/states.csv`].
+- **Estimands** (crystal bootstrap, 4,000 resamples, 3,996 valid; percentile 95 % CI) [`results/revision/strain/analysis_a40/estimands.csv`]:
+  - β_strain (raw, within) −0.15 [−0.54, 0.71]; β_strain,Z (density-corrected) −0.87 [−1.30, −0.01].
+  - β_B (TB09, across 5) −1.79 [−2.86, −0.57]; β_B,Z −1.27 [−3.54, 0.29]; β_B,PBE −1.27 [−3.02, 1.44].
+  - δ = 1.63 [0.07, 2.98] (bootstrap p 0.048, Holm 0.095: "different, inconclusive by multiplicity"); δ_Z = 0.39 [−1.00, 2.52] (Holm 0.39, inconclusive). Ratio β_strain/β_B 0.09 [−0.37, 0.84]; Z ratio 0.69 [−3.99, 1.66].
+  - Level swap β_swap (PBE → TB09, within GPAW) −0.85 [−0.96, −0.75]; D₁ = β_strain − β_swap 0.69 [0.37, 1.54] ("meaningfully different" by the A-36 rule); D₂ = β_strain,Z − β_swap −0.03 [−0.36, 0.86] (inconclusive); β_swap/β_B 0.47 [0.22, 1.56].
+  - Direct gap: β_strain,dir −0.14 [−0.31, 0.52], δ_dir 1.66 [0.29, 8.54].
+- **Per crystal** [`analysis_a40/per_crystal.csv`]: β_i −0.86 (BeS), −0.46 (MgSiN2), −0.33 (HfZnN2), +0.55 (KMgH3), +1.14 (KHO); β_i,Z −2.62 to +0.75; dlnE_g/ds is positive for BeS (+1.86) and negative for the other four (−1.2 to −4.4); R² of Y on X ≥ 0.994 in every crystal.
+- **Leave one out** [`analysis_a40/leave_one_out.csv`]: β_strain changes sign (−0.32 to +0.26); δ stays positive (0.97–2.36); δ_Z changes sign (−0.15 to 1.17); D₁ stays positive (0.54–1.10); D₂ −0.21 to 0.34.
+- **Figure:** `results/revision/strain/figures_a40/fig_a40_strain_partial.png` (and .pdf), from the CSVs above.
+- **Limitations (plain):** n = 5 of a frozen 50. Percentile bootstrap over 5 crystals is coarse and probably too narrow; no equivalence claim is possible (A-36 §9). The cross-material slopes rest on 5 points. Selection is not random: these are the crystals with the fewest missing states, which were also the faster ones (A-40 §6, A-40a); 6 of the 8 dispatched were L-group and 3 pnictides. δ_Z and β_strain change sign on leaving one crystal out, so by A-36 §9 they are inconclusive; the δ verdict fails Holm. The D₁ "meaningfully different" label is the A-36 rule applied mechanically to 5 crystals and should be read as a pilot signal, not a result. Mac and codespace states are mixed within crystals (justified by the gate). Biaxial, self-consistent-c and local-field analyses, and the other 42 crystals, are deferred.

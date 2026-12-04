@@ -1,0 +1,371 @@
+
+  ___ ___ ___ _ _ _  
+ |   |   |_  | | | | 
+ | | | | | . | | | | 
+ |__ |  _|___|_____|  26.11.0
+ |___|_|             
+
+User:   codespace@codespaces-c9f266
+Date:   Fri Dec  4 16:43:51 2026
+Arch:   x86_64
+Pid:    18670
+CWD:    /tmp/a40/repo
+units:  Angstrom and eV
+cores:  1
+OpenMP: False
+
+Versions:
+  Python: 3.13.18
+  ASE:    3.30.0
+  Numpy:  2.5.5
+  Scipy:  1.18.1
+  Libxc:  7.0.0
+
+Paths:
+  gpaw:  /tmp/a40/env/lib/python3.13/site-packages/gpaw
+  _gpaw: /tmp/a40/env/lib/python3.13/site-packages/
+        _gpaw.cpython-313-x86_64-linux-gnu.so
+  ase:   /tmp/a40/env/lib/python3.13/site-packages/ase
+  numpy: /tmp/a40/env/lib/python3.13/site-packages/numpy
+  scipy: /tmp/a40/env/lib/python3.13/site-packages/scipy
+
+Git-hashes:
+
+OMP_NUM_THREADS: 1
+
+Input parameters:
+  convergence: {bands: occupied,
+                density: 1e-06}
+  kpts: {gamma: True,
+         size: (8, 8, 8)}
+  maxiter: 300
+  mixer: {backend: pulay,
+          beta: 0.1,
+          method: separate,
+          nmaxold: 5,
+          weight: 50.0}
+  mode: {ecut: 500.0,
+         name: pw}
+  occupations: {fixmagmom: False,
+                name: fermi-dirac,
+                width: 0.001}
+  symmetry: {tolerance: 1e-05}
+  xc: {c: 1.2662492223401853,
+       name: TB09,
+       stencil: 1}
+
+System changes: positions, numbers, cell, pbc, initial_charges, initial_magmoms 
+
+Initialize ...
+
+species:
+  Sr:
+    name:    Strontium
+    id:      5c82a2ed51a870b30d7e02d84231aab6
+    Z:       38.0
+    valence: 10
+    core:    28
+    charge:  0.0  # [|e|]
+    file:    /tmp/a40/env/lib/python3.13/site-packages/gpaw_data/setups/Sr.LDA.gz
+    compensation charges:
+      type: gauss
+      rc: 0.40  # [Å]
+      lmax: 2
+    cutoffs:
+      filter: 2.39  # [Å]
+      core: 1.85  # [Å]
+    projectors
+    | kind |    occ | energy [eV] | rcut [Å] |
+    |------|--------|-------------|----------|
+    |   4s |  2.000 |     -40.901 |    1.291 |
+    |   5s |  2.000 |      -3.641 |    1.291 |
+    |   4p |  6.000 |     -22.864 |    1.291 |
+    |    p |        |       4.348 |    1.291 |
+    |    d |        |       0.000 |    1.254 |
+  
+    Using partial waves for Sr as LCAO basis
+
+  I:
+    name:    Iodine
+    id:      b559721c0c096a7b4c8fc0e0f4de5cf4
+    Z:       53.0
+    valence: 7
+    core:    46
+    charge:  0.0  # [|e|]
+    file:    /tmp/a40/env/lib/python3.13/site-packages/gpaw_data/setups/I.LDA.gz
+    compensation charges:
+      type: gauss
+      rc: 0.37  # [Å]
+      lmax: 2
+    cutoffs:
+      filter: 2.06  # [Å]
+      core: 2.90  # [Å]
+    projectors
+    | kind |    occ | energy [eV] | rcut [Å] |
+    |------|--------|-------------|----------|
+    |   5s |  2.000 |     -17.626 |    1.164 |
+    |   5p |  5.000 |      -7.241 |    1.164 |
+    |    s |        |       9.585 |    1.164 |
+    |    p |        |      19.970 |    1.164 |
+    |    d |        |       0.000 |    1.164 |
+  
+    Using partial waves for I as LCAO basis
+
+  N:
+    name:    Nitrogen
+    id:      c467cdfa1b75f62c8f7a0469921b1cfb
+    Z:       7.0
+    valence: 5
+    core:    2
+    charge:  0.0  # [|e|]
+    file:    /tmp/a40/env/lib/python3.13/site-packages/gpaw_data/setups/N.LDA.gz
+    compensation charges:
+      type: gauss
+      rc: 0.18  # [Å]
+      lmax: 2
+    cutoffs:
+      filter: 1.11  # [Å]
+      core: 0.96  # [Å]
+    projectors
+    | kind |    occ | energy [eV] | rcut [Å] |
+    |------|--------|-------------|----------|
+    |   2s |  2.000 |     -18.420 |    0.603 |
+    |   2p |  3.000 |      -7.237 |    0.529 |
+    |    s |        |       8.791 |    0.603 |
+    |    p |        |      19.974 |    0.529 |
+    |    d |        |       0.000 |    0.577 |
+  
+    Using partial waves for N as LCAO basis
+
+Reference energy: -367647.829799  # eV
+
+Spin-paired calculation
+
+Convergence criteria:
+ Maximum [total energy] change in last 3 cyles: 0.0005 eV / valence electron
+ Maximum integral of absolute [dens]ity residual: 1e-06 electrons / valence electron
+ Maximum integral of absolute [eigenst]ate residual squared: 4e-08 eV^2 / valence electron
+ Maximum number of scf [iter]ations: 300
+ (Square brackets indicate name in SCF output, whereas a 'c' in
+ the SCF output indicates the quantity has converged.)
+
+Symmetries present (total): 12
+
+  ( 1  0  0)  ( 1  0  0)  ( 0  1  0)  ( 0  1  0)  ( 0  0  1)  ( 0  0  1)
+  ( 0  1  0)  ( 0  0  1)  ( 1  0  0)  ( 0  0  1)  ( 1  0  0)  ( 0  1  0)
+  ( 0  0  1)  ( 0  1  0)  ( 0  0  1)  ( 1  0  0)  ( 0  1  0)  ( 1  0  0)
+
+  ( 0  0 -1)  ( 0  0 -1)  ( 0 -1  0)  ( 0 -1  0)  (-1  0  0)  (-1  0  0)
+  ( 0 -1  0)  (-1  0  0)  ( 0  0 -1)  (-1  0  0)  ( 0  0 -1)  ( 0 -1  0)
+  (-1  0  0)  ( 0 -1  0)  (-1  0  0)  ( 0  0 -1)  ( 0 -1  0)  ( 0  0 -1)
+
+512 k-points: 8 x 8 x 8 Monkhorst-Pack grid + [1/16,1/16,1/16]
+65 k-points in the irreducible part of the Brillouin zone
+       k-points in crystal coordinates                weights
+   0:     0.00000000    0.00000000    0.00000000          1/512
+   1:     0.12500000    0.00000000   -0.12500000          6/512
+   2:     0.12500000    0.00000000    0.00000000          6/512
+   3:     0.12500000    0.12500000   -0.12500000          6/512
+   4:     0.12500000    0.12500000    0.00000000          6/512
+   5:     0.12500000    0.12500000    0.12500000          2/512
+   6:     0.25000000   -0.12500000   -0.12500000          6/512
+   7:     0.25000000    0.00000000   -0.25000000          6/512
+   8:     0.25000000    0.00000000   -0.12500000         12/512
+   9:     0.25000000    0.00000000    0.00000000          6/512
+          ...
+  64:     0.50000000    0.50000000    0.50000000          1/512
+
+Wave functions: Plane wave expansion
+  Cutoff energy: 500.000 eV
+  Number of coefficients (min, max): 2956, 3006
+  Pulay-stress correction: 0.000000 eV/Ang^3 (de/decut=0.000000)
+  Using FFTW library
+  ScaLapack parameters: grid=1x1, blocksize=None
+  Wavefunction extrapolation:
+    Improved wavefunction reuse through dual PAW basis 
+
+Occupation numbers: Fermi-Dirac:
+  width: 0.0010  # eV
+ 
+
+Eigensolver
+   Davidson(niter=2) 
+
+Densities:
+  Coarse grid: 45*45*45 grid
+  Fine grid: 90*90*90 grid
+  Total Charge: 0.000000 
+
+Density mixing:
+  Method: separate
+  Backend: pulay
+  Linear mixing parameter: 0.1
+  old densities: 5
+  Width of damping distribution: 1.1
+  Damping of long wavelength oscillations: 50 
+
+Hamiltonian:
+  XC and Coulomb potentials evaluated on a 90*90*90 grid
+  Using the TB09 Exchange-Correlation functional
+  External potential:
+    NoExternalPotential
+ 
+
+XC parameters: TB09 with 1 nearest neighbor stencil
+
+Memory estimate:
+  Process memory now: 166.32 MiB
+  Calculator: 140.79 MiB
+    Density: 29.79 MiB
+      Arrays: 18.08 MiB
+      Localized functions: 4.77 MiB
+      Mixer: 6.95 MiB
+    Hamiltonian: 13.34 MiB
+      Arrays: 11.82 MiB
+      XC: 1.39 MiB
+      Poisson: 0.00 MiB
+      vbar: 0.13 MiB
+    Wavefunctions: 97.66 MiB
+      Arrays psit_nG: 53.67 MiB
+      Eigensolver: 1.10 MiB
+      Projections: 0.93 MiB
+      Projectors: 35.50 MiB
+      PW-descriptor: 6.46 MiB
+
+Total number of cores used: 1
+
+Number of atoms: 4
+Number of atomic orbitals: 18
+Number of bands in calculation: 18
+Number of valence electrons: 32
+Bands to converge: occupied
+
+... initialized
+
+Initializing position-dependent things.
+
+Density initialized from atomic densities
+Creating initial wave functions:
+  18 bands from LCAO basis set
+
+                             
+                             
+                             
+                             
+                    Sr       
+                             
+                             
+                             
+                             
+                             
+                             
+                             
+               N             
+                             
+                             
+                             
+                             
+                             
+                             
+                             
+                             
+           Sr                
+                             
+                             
+                             
+                             
+                             
+       I                     
+                             
+                             
+                             
+                             
+
+Atomic positions and initial magnetic moments
+
+Positions:
+   0 Sr     1.318240    0.794789    5.116065    ( 0.0000,  0.0000,  0.0000)
+   1 Sr     4.576120    2.759019   17.759841    ( 0.0000,  0.0000,  0.0000)
+   2 I     -0.000000   -0.000000   -0.000000    ( 0.0000,  0.0000,  0.0000)
+   3 N      2.947180    1.776904   11.437953    ( 0.0000,  0.0000,  0.0000)
+
+Unit cell:
+           periodic     x           y           z      points  spacing
+  1. axis:    yes    4.006995    0.006638    7.282091    45     0.0785
+  2. axis:    yes    1.876353    3.540529    7.282091    45     0.0785
+  3. axis:    yes    0.011012    0.006639    8.311723    45     0.0785
+
+  Lengths:   8.311733   8.311733   8.311733
+  Angles:   28.746015  28.746015  28.746015
+
+Effective grid spacing dv^(1/3) = 0.1088
+
+iter:   1 16:44:22 10411.222592
+iter:   2 16:44:48 10433.628425   +0.67  -0.72
+iter:   3 16:45:16 10432.826254   -0.35  -1.12
+iter:   4 16:45:43 10436.085577   -0.69  -0.99
+iter:   5 16:46:10 10434.258280   -1.40  -1.13
+iter:   6 16:46:37 10436.328653   -1.59  -1.03
+iter:   7 16:47:04 10438.452504   -1.92  -1.15
+iter:   8 16:47:30 10438.525350   -3.01  -1.27
+iter:   9 16:47:57 10439.021498   -2.91  -1.30
+iter:  10 16:48:23 10438.606746   -3.50  -1.39
+iter:  11 16:48:49 10439.667015   -2.39  -1.38
+iter:  12 16:49:16 10443.063639   -1.64  -1.30
+iter:  13 16:49:43 10454.356024   -0.26  -1.31
+iter:  14 16:50:09 10448.493518   -0.51  -1.14
+iter:  15 16:50:36 10434.819490   -0.32  -1.65
+iter:  16 16:51:02 10447.732699   +0.09  -1.10
+iter:  17 16:51:29 10442.205298   +0.41  -1.09
+iter:  18 16:51:55 10444.300561   -0.15  -1.40
+iter:  19 16:52:22 10443.836554   -0.96  -1.91
+iter:  20 16:52:49 10443.579684   -2.05  -1.79
+iter:  21 16:53:17 10443.374418   -3.13  -1.96
+iter:  22 16:53:44 10442.776900   -2.87  -1.87
+iter:  23 16:54:11 10443.184174   -2.34  -1.76
+iter:  24 16:54:38 10443.265962   -3.25  -1.93
+iter:  25 16:55:04 10443.554656   -2.88  -1.90
+iter:  26 16:55:31 10443.713831   -4.15  -2.01
+iter:  27 16:55:58 10441.910858   -1.98  -2.01
+iter:  28 16:56:25 10442.971894   -1.58  -1.63
+iter:  29 16:56:52 10443.055346   -1.96  -2.03
+iter:  30 16:57:19 10441.914109   -2.65  -1.83
+iter:  31 16:57:46 10442.015319   -2.78  -1.67
+iter:  32 16:58:12 10442.337852   -3.61  -1.73
+iter:  33 16:58:39 10442.400621   -4.09  -1.76
+iter:  34 16:59:07 10445.066816   -1.45  -1.76
+iter:  35 16:59:34 10444.132459   -1.27  -2.18
+iter:  36 17:00:00 10444.678484   -1.48  -1.95
+iter:  37 17:00:27 10444.061724   -1.74  -2.68
+iter:  38 17:00:54 10444.570637   -1.96  -2.04
+iter:  39 17:01:21 10444.566081   -2.73  -2.63
+iter:  40 17:01:47 10444.931708   -2.75  -2.33
+iter:  41 17:02:13 10444.990525   -3.93  -2.74
+iter:  42 17:02:40 10444.809053   -3.94  -2.64
+iter:  43 17:03:07 10445.218430   -2.84  -2.50
+iter:  44 17:03:34 10445.229425   -3.17  -2.82
+iter:  45 17:04:01 10445.395190   -3.20  -2.95
+iter:  46 17:04:28 10445.123712   -2.84  -2.78
+iter:  47 17:04:55 10445.018308   -4.06  -2.76
+iter:  48 17:05:23 10445.113441   -4.82  -2.84
+iter:  49 17:05:49 10445.068243   -4.47  -2.95
+iter:  50 17:06:16 10445.129206   -4.02  -2.81
+iter:  51 17:06:43 10445.135246   -4.88  -3.09
+iter:  52 17:07:10 10445.160551   -4.80  -2.98
+iter:  53 17:07:37 10445.190825   -5.74  -3.12
+iter:  54 17:08:04 10445.114853   -4.38  -3.18
+iter:  55 17:08:30 10445.121768   -4.54  -2.88
+iter:  56 17:08:57 10445.218506   -4.53  -3.00
+iter:  57 17:09:24 10445.293690   -4.76  -3.40
+iter:  58 17:09:51 10445.312963   -5.71  -3.89
+iter:  59 17:10:18 10445.259271   -4.62  -3.79
+iter:  60 17:10:45 10445.325141   -4.11  -3.43
+iter:  61 17:11:13 10445.287633   -4.07  -3.37
+iter:  62 17:11:40 10445.286723   -4.50  -3.53
+iter:  63 17:12:07 10445.261088   -4.60  -4.29
+iter:  64 17:12:35 10445.259645   -5.36  -3.46
+iter:  65 17:13:02 10445.255557c  -5.94  -3.67
+iter:  66 17:13:30 10445.265304c  -5.81  -3.53
+iter:  67 17:13:57 10445.255438c  -5.75  -3.71
+iter:  68 17:14:24 10445.247159   -6.82  -3.52
+iter:  69 17:14:51 10445.248404c  -7.34  -3.53

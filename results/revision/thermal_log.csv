@@ -1,0 +1,6 @@
+utc,cpu_temp_c,running,paused,action
+2026-12-01T16:46:02Z,88.2,10,5,hard limit: paused 5
+2026-12-01T16:46:12Z,87.2,5,7,hard limit: paused 2
+2026-12-01T16:46:22Z,86.2,3,8,hard limit: paused 1
+2026-12-01T16:47:22Z,80.4,2,8,
+2026-12-01T16:47:32Z,73.2,2,7,resumed 1 strain

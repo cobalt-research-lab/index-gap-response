@@ -1,0 +1,13 @@
+{
+ "jid": "JVASP-117700",
+ "ladder_source": "results/revision/strain/runs/JVASP-117700/tb09_ladder.json",
+ "c0": 1.2231498935501532,
+ "mesh": [
+  9,
+  15,
+  6
+ ],
+ "nbands": 32,
+ "k_converged": true,
+ "density": 4.0
+}

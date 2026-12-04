@@ -1,0 +1,13 @@
+# A-40 freeze record (time-limited completion of the A-36 primary states on 8 crystals). Written before any A-36 estimand was computed.
+frozen_utc: 2026-12-04T15:59:14Z
+9bdb4db8ad644606eb3a6ed8a45035474a280eee70e47b36febc48c1c32735e0  research/AMENDMENT_A40_time_limited_completion.md
+e73dabb5cfbf43ffcf6ef27c23c98c7eec77c112d751b29f021989ac3995ef99  scripts/strain/run_states_a40.py
+8714551aceb80bc964494bbca6a32a3877240373949bc972f8aa2dfecf536f60  scripts/strain/analyze_a40.py
+771507f3f37cba68c9d6318a5b906d7630bac43d3b9679c20ebd1b2450b27658  scripts/strain/figures_a40.py
+11a80c4a1cbda41e93f7430ccd4ff7cbe1e5cb53eb518b99b7c86842e6a78f54  scripts/strain/analyze.py
+f2bd0701cfce562d1edc11cccb93309ebad865c7aec7829758c811a2a81c0cab  scripts/strain/run_crystal.py
+2874b0ae888d148ce5178eb8fbccdad40af0d6dcafc7b01ee679acad87a10fee  scripts/strain/common.py
+41c4a923dbc0818806d15e5c6055662a42b8d2050d4fec506c4eeb09ecd350ee  results/revision/strain/inputs/sample_A36.csv
+# A-40a addendum, frozen 2026-12-04T16:40:03Z (before any estimand)
+bf253a073d6d6a3e452d8ab1aa332ce5ecf34cd4d0b5486093fc5745e4f75e43  research/AMENDMENT_A40a_cutoff.md
+# post hoc 2026-12-04T16:41:10Z (A-40a pilot mode, before any estimand): 85c27daac09db3e0a57ee239b0b5672fd4cfa2bd212d0a9acdc079b6b6fabc28  scripts/strain/analyze_a40.py

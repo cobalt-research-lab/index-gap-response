@@ -1,0 +1,13 @@
+{
+ "route": "rho",
+ "E_D_eV": 2.1039232721873407,
+ "r": 1.879613431541844,
+ "r_p25": 1.4466152606650047,
+ "r_p75": 2.1925229573124136,
+ "n_materials": 22,
+ "n_formulas": 22,
+ "loo_median_abs_rel_err_epsm1": 0.0337474924759098,
+ "loo_median_rel_err_epsm1": 0.0013891008903511581,
+ "uncorrected_median_abs_rel_err_epsm1": 0.10978580163713292,
+ "uncorrected_median_rel_err_epsm1": 0.10978580163713292
+}

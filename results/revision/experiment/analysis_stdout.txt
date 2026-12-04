@@ -1,0 +1,160 @@
+{
+ "label": "A-38 post-review new analyses (not confirmatory; frozen H5 unchanged)",
+ "p_L_hat_used_for_B3": 2.521623020818378,
+ "bands": {
+  "L1": [
+   0.9652212532491088,
+   1.3279898791042561
+  ],
+  "L2": [
+   2.0304425064982174,
+   2.555979758208512
+  ],
+  "L3": [
+   3.095663759747326,
+   3.7839696373127683
+  ]
+ },
+ "n_boot": 4000,
+ "p_values_raw": {
+  "a": 0.00024993751562109475,
+  "b": 0.2989252686828293,
+  "c": 0.47438140464883777,
+  "d": 0.0004998750312421895
+ },
+ "p_values_holm": {
+  "a": 0.000999750062484379,
+  "d": 0.0014996250937265685,
+  "b": 0.5978505373656586,
+  "c": 0.5978505373656586
+ },
+ "c_best": "B3_OPT_penn_pL",
+ "c_second": "B2_raw_MBJ",
+ "decisions": {
+  "a": "experimental exponent below the OPT->MBJ exponent on the same crystals (meaningfully, D_a >= 0.3)",
+  "a_band": "p_exp between L1 and L2",
+  "a_band_relation": {
+   "L1": "above",
+   "L2": "below",
+   "L3": "below"
+  },
+  "b_OPT_b1": "differs from OPT level",
+  "b_OPT_b2": "differs from OPT level",
+  "b_MBJ_b1": "inconclusive",
+  "b_MBJ_b2": "equivalent to MBJ level (90% CI within +-0.15)",
+  "c": "B3_OPT_penn_pL has the lowest MdARE point estimate, not distinguishable from B2_raw_MBJ",
+  "d": "light-element crystals behave differently (D_a differs)"
+ },
+ "set_sizes": {
+  "S_primary": {
+   "crystals": 121,
+   "formulas": 109,
+   "light_crystals": 50,
+   "light_formulas": 43,
+   "with_matbench_gap": 24,
+   "tiers": {
+    "Q2": 92,
+    "Q1": 29
+   }
+  },
+  "S_asfrozen": {
+   "crystals": 131,
+   "formulas": 119,
+   "light_crystals": 55,
+   "light_formulas": 48,
+   "with_matbench_gap": 29,
+   "tiers": {
+    "Q2": 100,
+    "Q1": 31
+   }
+  },
+  "S_Q1": {
+   "crystals": 29,
+   "formulas": 29,
+   "light_crystals": 2,
+   "light_formulas": 2,
+   "with_matbench_gap": 9,
+   "tiers": {
+    "Q1": 29
+   }
+  },
+  "S_all": {
+   "crystals": 167,
+   "formulas": 148,
+   "light_crystals": 68,
+   "light_formulas": 56,
+   "with_matbench_gap": 33,
+   "tiers": {
+    "Q2": 92,
+    "Q3": 46,
+    "Q1": 29
+   }
+  },
+  "S_uncorr": {
+   "crystals": 121,
+   "formulas": 109,
+   "light_crystals": 50,
+   "light_formulas": 43,
+   "with_matbench_gap": 24,
+   "tiers": {
+    "Q2": 92,
+    "Q1": 29
+   }
+  },
+  "S_r25": {
+   "crystals": 121,
+   "formulas": 109,
+   "light_crystals": 50,
+   "light_formulas": 43,
+   "with_matbench_gap": 24,
+   "tiers": {
+    "Q2": 92,
+    "Q1": 29
+   }
+  },
+  "S_r75": {
+   "crystals": 121,
+   "formulas": 109,
+   "light_crystals": 50,
+   "light_formulas": 43,
+   "with_matbench_gap": 24,
+   "tiers": {
+    "Q2": 92,
+    "Q1": 29
+   }
+  },
+  "S_noR2": {
+   "crystals": 118,
+   "formulas": 106,
+   "light_crystals": 48,
+   "light_formulas": 41,
+   "with_matbench_gap": 23,
+   "tiers": {
+    "Q2": 89,
+    "Q1": 29
+   }
+  },
+  "S_new": {
+   "crystals": 94,
+   "formulas": 83,
+   "light_crystals": 48,
+   "light_formulas": 41,
+   "with_matbench_gap": 15,
+   "tiers": {
+    "Q2": 92,
+    "Q1": 2
+   }
+  },
+  "S_H5overlap": {
+   "crystals": 40,
+   "formulas": 40,
+   "light_crystals": 5,
+   "light_formulas": 5,
+   "with_matbench_gap": 14,
+   "tiers": {
+    "Q1": 27,
+    "Q3": 13
+   }
+  }
+ }
+}

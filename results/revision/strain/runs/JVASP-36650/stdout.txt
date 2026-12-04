@@ -1,0 +1,12 @@
+.gpaw_env/venv/lib/python3.13/site-packages/gpaw/utilities/gpts.py:43: UserWarning: Initial realspace grid (15,15,27) inconsistent with symmetries.
+  warnings.warn(
+.gpaw_env/venv/lib/python3.13/site-packages/gpaw/utilities/gpts.py:70: UserWarning: Using symmetrized grid: (27,27,27).
+
+  warnings.warn('Using symmetrized grid: ({},{},{}).\n'.format(*N_c))
+.gpaw_env/venv/lib/python3.13/site-packages/gpaw/utilities/gpts.py:43: UserWarning: Initial realspace grid (16,16,28) inconsistent with symmetries.
+  warnings.warn(
+.gpaw_env/venv/lib/python3.13/site-packages/gpaw/utilities/gpts.py:70: UserWarning: Using symmetrized grid: (28,28,28).
+
+  warnings.warn('Using symmetrized grid: ({},{},{}).\n'.format(*N_c))
+.gpaw_env/venv/lib/python3.13/site-packages/gpaw/utilities/gpts.py:43: UserWarning: Initial realspace grid (15,15,28) inconsistent with symmetries.
+  warnings.warn(

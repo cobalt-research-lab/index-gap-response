@@ -1,0 +1,4 @@
+{"event": "start", "ncores": 3, "utc": "2026-12-01T16:28:38Z"}
+{"event": "dispatch", "jid": "JVASP-133773", "rank": 1, "ecut_check": true, "utc": "2026-12-01T16:28:39Z"}
+{"event": "dispatch", "jid": "JVASP-37015", "rank": 2, "ecut_check": true, "utc": "2026-12-01T16:28:39Z"}
+{"event": "dispatch", "jid": "JVASP-117700", "rank": 3, "ecut_check": true, "utc": "2026-12-01T16:28:39Z"}

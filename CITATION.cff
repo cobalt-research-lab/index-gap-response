@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software or its derived data, please cite the paper below and this repository."
 type: software
-title: "index-gap-response: code and data for 'Within-crystal and cross-material contributions to the computed refractive index–band gap trade-off'"
-version: 1.0.0
+title: "index-gap-response: code and data for 'Electronic permittivity falls less steeply with band gap within a crystal than across materials'"
+version: 2.0.0
 doi: 10.5281/zenodo.24704668
 identifiers:
   - type: doi

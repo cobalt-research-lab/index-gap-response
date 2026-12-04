@@ -1,0 +1,58 @@
+Traceback (most recent call last):
+  File "scripts/strain/run_crystal.py", line 269, in <module>
+    main()
+    ~~~~^^
+  File "scripts/strain/run_crystal.py", line 261, in main
+    run_primary(cr)
+    ~~~~~~~~~~~^^^^
+  File "scripts/strain/run_crystal.py", line 206, in run_primary
+    lad = cr.ladder('TB09'); progress_note(jid, 'tb09_ladder')
+  File "scripts/strain/run_crystal.py", line 134, in ladder
+    calc, info = scf(a, level, None, scf_mesh, self.logdir, state)
+                 ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "scripts/strain/run_crystal.py", line 52, in scf
+    a.get_potential_energy()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File ".gpaw_env/venv/lib/python3.13/site-packages/ase/atoms.py", line 2123, in get_potential_energy
+    energy = self._calc.get_potential_energy(self)
+  File ".gpaw_env/venv/lib/python3.13/site-packages/ase/calculators/abc.py", line 25, in get_potential_energy
+    return self.get_property(name, atoms)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File ".gpaw_env/venv/lib/python3.13/site-packages/ase/calculators/calculator.py", line 517, in get_property
+    self.calculate(atoms, [name], system_changes)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".gpaw_env/venv/lib/python3.13/site-packages/gpaw/old/calculator.py", line 474, in calculate
+    for _ in self.icalculate(atoms, properties, system_changes):
+             ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".gpaw_env/venv/lib/python3.13/site-packages/gpaw/old/calculator.py", line 512, in icalculate
+    yield from self.scf.irun(
+    ...<2 lines>...
+        self.log, self.call_observers)
+  File ".gpaw_env/venv/lib/python3.13/site-packages/gpaw/scf.py", line 56, in irun
+    restart = self.iterate_eigensolver(wfs, ham, dens, log)
+  File ".gpaw_env/venv/lib/python3.13/site-packages/gpaw/scf.py", line 133, in iterate_eigensolver
+    e_entropy = wfs.calculate_occupation_numbers(self.fix_fermi_level)
+  File ".gpaw_env/venv/lib/python3.13/site-packages/gpaw/old/wavefunctions/base.py", line 212, in calculate_occupation_numbers
+    f_qn, fermi_levels, e_entropy = self.occupations.calculate(
+                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        nelectrons=self.nvalence / degeneracy,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+                            if self.fermi_levels is not None else None),
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        fix_fermi_level=fix_fermi_level)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".gpaw_env/venv/lib/python3.13/site-packages/gpaw/occupations.py", line 190, in calculate
+    result[:] = self._calculate(
+                ~~~~~~~~~~~~~~~^
+        nelectrons, eig_un, weight_u, spins, f_un,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        fermi_levels_guess[0], fix_fermi_level)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".gpaw_env/venv/lib/python3.13/site-packages/gpaw/occupations.py", line 332, in _calculate
+    fermi_level, niter = findroot(func, x)
+                         ~~~~~~~~^^^^^^^^^
+  File ".gpaw_env/venv/lib/python3.13/site-packages/gpaw/occupations.py", line 451, in findroot
+    assert niter < 1000
+           ^^^^^^^^^^^^
+AssertionError

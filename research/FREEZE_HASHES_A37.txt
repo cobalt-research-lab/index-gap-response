@@ -1,0 +1,5 @@
+# A-37 spectra plan freeze (computed before any sample spectrum was downloaded or any A-37 result computed)
+# frozen_utc 2026-12-01T07:23:55Z
+dc63dd7b0d351be806a4a612ac2a7d5cf6081f773cfc17645d35c9b07a44575e  AMENDMENT_A37_spectra_plan.md
+914756ed61d1133574edc89310f6a346419baf632bfec40eb1642c30ba6d0095  ../results/revision/spectra/sample.csv
+c946fbb42a95db23bfa24295a8a0ad6628a28128b97682fd467c35f6e0fae5e5  ../results/revision/spectra/candidates.csv

@@ -1,0 +1,60 @@
+source,ref,meas,name,nD_mean,Vm,lit_ref,formula_meas,stage,formula,stoich,eps_D,mean_n_only,match_status,pstat,jid,p_rule,v_best,v_second,n_cand0,n_cand_final
+NZ25,ejm-37-889-2025-t02.xlsx row 3,NaI ⋅ 2H2O,NaI ⋅ 2H2O,1.5979,124.34,this work,H4INaO2,formula_in_P_all,H4INaO2,stoichiometric,2.5532844100000003,True,matched,P-resolved,JVASP-85781,icsd+volume,-0.034943455719309804,,1.0,1.0
+NZ25,ejm-37-889-2025-t02.xlsx row 4,RbI,RbI,1.6465,98.87,Kublitzky (1934); Erdmann (1894),IRb,formula_in_P_all,IRb,stoichiometric,2.71096225,True,matched,P-resolved,JVASP-1945,icsd+volume,-0.011887693151764734,-0.16452665435127278,2.0,1.0
+NZ25,ejm-37-889-2025-t02.xlsx row 5,RbI,RbI,1.6474,98.87,Sprockhoff (1903),IRb,formula_in_P_all,IRb,stoichiometric,2.71392676,True,matched,P-resolved,JVASP-1945,icsd+volume,-0.011887693151764734,-0.16452665435127278,2.0,1.0
+NZ25,ejm-37-889-2025-t02.xlsx row 6,KIb,KIb,1.6656,88.59,Gyulai (1927),IbK,formula_not_in_P_all,,,,,,,,,,,,
+NZ25,ejm-37-889-2025-t02.xlsx row 7,KIb,KIb,1.6659,88.59,Gyulai (1927),IbK,formula_not_in_P_all,,,,,,,,,,,,
+NZ25,ejm-37-889-2025-t02.xlsx row 8,KI,KI,1.6664,88.59,Harting (1948) cited after Ballard et al. (1972),IK,formula_in_P_all,IK,stoichiometric,2.7768889600000004,True,matched,P-resolved,JVASP-1942,icsd+volume,-0.02492445390237724,-0.1466455371000426,3.0,1.0
+NZ25,ejm-37-889-2025-t02.xlsx row 9,KI,KI,1.6666,88.59,Topsoe and Christiansen (1874),IK,formula_in_P_all,IK,stoichiometric,2.77755556,True,matched,P-resolved,JVASP-1942,icsd+volume,-0.02492445390237724,-0.1466455371000426,3.0,1.0
+NZ25,ejm-37-889-2025-t02.xlsx row 10,KIc,KIc,1.6678,88.59,Korth (1933),IcK,formula_not_in_P_all,,,,,,,,,,,,
+NZ25,ejm-37-889-2025-t02.xlsx row 11,KIc,KIc,1.6682,88.59,Korth (1933),IcK,formula_not_in_P_all,,,,,,,,,,,,
+NZ25,ejm-37-889-2025-t02.xlsx row 12,KI,KI,1.668,89.17,Swanson and Tatge (1953),IK,formula_in_P_all,IK,stoichiometric,2.782224,True,matched,P-resolved,JVASP-1942,icsd+volume,-0.03145012962522425,-0.15317121282288965,3.0,1.0
+NZ25,ejm-37-889-2025-t02.xlsx row 13,KI,KI,1.6706,88.27,this work,IK,formula_in_P_all,IK,stoichiometric,2.7909043600000003,True,matched,P-resolved,JVASP-1942,icsd+volume,-0.02130576851057761,-0.14302685170824303,3.0,1.0
+NZ25,ejm-37-889-2025-t02.xlsx row 14,KI,KI,1.677,88.59,Weast et al. (1985),IK,formula_in_P_all,IK,stoichiometric,2.812329,True,matched,P-resolved,JVASP-1942,icsd+volume,-0.02492445390237724,-0.1466455371000426,3.0,1.0
+NZ25,ejm-37-889-2025-t02.xlsx row 15,CsI-αd,CsI-αd,1.661,111.09,Winchell and Winchell (1931),CsI,formula_not_in_P_all,,,,,,,,,,,,
+NZ25,ejm-37-889-2025-t02.xlsx row 16,NH4I,NH4I,1.7007,95.62,Swanson et al. (1955a),H4IN,formula_in_P_all,H4IN,stoichiometric,2.8923804900000003,True,observed_polymorph_absent,,,icsd+volume,-0.16642458567802546,,2.0,
+NZ25,ejm-37-889-2025-t02.xlsx row 17,NH4I,NH4I,1.703,95.62,Winchell and Winchell (1931),H4IN,formula_in_P_all,H4IN,stoichiometric,2.9002090000000003,True,observed_polymorph_absent,,,icsd+volume,-0.16642458567802546,,2.0,
+NZ25,ejm-37-889-2025-t02.xlsx row 18,NH4I,NH4I,1.7031,95.62,Weast et al. (1985),H4IN,formula_in_P_all,H4IN,stoichiometric,2.90054961,True,observed_polymorph_absent,,,icsd+volume,-0.16642458567802546,,2.0,
+NZ25,ejm-37-889-2025-t02.xlsx row 19,NaI,NaI,1.774,67.93,Swanson et al. (1955a),INa,formula_in_P_all,INa,stoichiometric,3.147076,True,matched,P-resolved,JVASP-1996,icsd+volume,-0.022175792021558234,,4.0,1.0
+NZ25,ejm-37-889-2025-t02.xlsx row 20,NaI,NaI,1.7745,67.93,Weast et al. (1985); Winchell and Winchell (1931),INa,formula_in_P_all,INa,stoichiometric,3.1488502499999997,True,matched,P-resolved,JVASP-1996,icsd+volume,-0.022175792021558234,,4.0,1.0
+NZ25,ejm-37-889-2025-t02.xlsx row 21,CsI-βd,CsI-βd,1.7876,95.03,Winchell and Winchell (1931),CsI,formula_not_in_P_all,,,,,,,,,,,,
+NZ25,ejm-37-889-2025-t02.xlsx row 22,LiI,LiI,1.955,54.89,Spangenberg (1922); Winchell and Winchell (1931),ILi,formula_in_P_all,ILi,stoichiometric,3.8220250000000004,True,matched,P-insensitive,JVASP-8563,icsd+volume+first_of_2,-0.03478940262086741,-0.038890669867810625,4.0,2.0
+NZ25,ejm-37-889-2025-t02.xlsx row 23,AgI-αe,AgI-αe,2.1816,68.54,Wernicke (1871),AgI,formula_in_P_all,AgI,stoichiometric,4.75937856,True,matched,P-insensitive,JVASP-1957,icsd+volume+first_of_2,0.029632515856196924,0.02977891760328048,6.0,2.0
+NZ25,ejm-37-889-2025-t02.xlsx row 24,AgI-αe,AgI-αe,2.2,68.54,Larsen (1921); Wernicke (1871),AgI,formula_in_P_all,AgI,stoichiometric,4.840000000000001,True,matched,P-insensitive,JVASP-1957,icsd+volume+first_of_2,0.029632515856196924,0.02977891760328048,6.0,2.0
+NZ25,ejm-37-889-2025-t02.xlsx row 25,AgIe,AgIe,2.2133,68.54,Weast et al. (1985),AgIe,formula_not_in_P_all,,,,,,,,,,,,
+NZ25,ejm-37-889-2025-t02.xlsx row 26,AgIe,AgIe,2.2217,68.66,Merwin (1930),AgIe,formula_not_in_P_all,,,,,,,,,,,,
+NZ25,ejm-37-889-2025-t02.xlsx row 27,AgIe,AgIe,2.2277,68.66,Merwin (1930),AgIe,formula_not_in_P_all,,,,,,,,,,,,
+NZ25,ejm-37-889-2025-t02.xlsx row 29,NaBr ⋅ 2H2O,NaBr ⋅ 2H2O,1.5191,106.6,Wulff and Schaller (1934),BrH4NaO2,formula_not_in_P_all,,,,,,,,,,,,
+NZ25,ejm-37-889-2025-t02.xlsx row 30,KBrf,KBrf,1.559,71.743,Weast et al. (1985),BrK,formula_in_P_all,BrK,stoichiometric,2.430481,True,matched,P-resolved,JVASP-1993,icsd+volume,-0.016688979231228796,-0.15505414047623223,2.0,1.0
+NZ25,ejm-37-889-2025-t02.xlsx row 31,KBr,KBr,1.5593,71.743,Topsoe and Christiansen (1874),BrK,formula_in_P_all,BrK,stoichiometric,2.4314164899999997,True,matched,P-resolved,JVASP-1993,icsd+volume,-0.016688979231228796,-0.15505414047623223,2.0,1.0
+NZ25,ejm-37-889-2025-t02.xlsx row 32,KBr,KBr,1.56,71.743,this work,BrK,formula_in_P_all,BrK,stoichiometric,2.4336,True,matched,P-resolved,JVASP-1993,icsd+volume,-0.016688979231228796,-0.15505414047623223,2.0,1.0
+NZ25,ejm-37-889-2025-t02.xlsx row 33,KBr,KBr,1.5606,71.743,Palik (1991),BrK,formula_in_P_all,BrK,stoichiometric,2.43547236,True,matched,P-resolved,JVASP-1993,icsd+volume,-0.016688979231228796,-0.15505414047623223,2.0,1.0
+NZ25,ejm-37-889-2025-t02.xlsx row 34,RbBr,RbBr,1.553,81.303,Palik (1998); Jaffe (1996); Swanson et al. (1957); Winchell and Winchell (1931),BrRb,formula_in_P_all,BrRb,stoichiometric,2.411809,True,matched,P-resolved,JVASP-1921,icsd+volume,-0.0065027631502095964,-0.17010059268632347,2.0,1.0
+NZ25,ejm-37-889-2025-t02.xlsx row 35,SiBr4,SiBr4,1.579,173.949,Winchell and Winchell (1931),Br4Si,formula_not_in_P_all,,,,,,,,,,,,
+NZ25,ejm-37-889-2025-t02.xlsx row 36,GeBr4,GeBr4,1.6269,174.316,Weast et al. (1985); Dennis and Hance (1922),Br4Ge,formula_not_in_P_all,,,,,,,,,,,,
+NZ25,ejm-37-889-2025-t02.xlsx row 37,NaBr,NaBr,1.6412,53.295,Weast et al. (1985); Spangenberg (1922); Winchell and Winchell (1931),BrNa,formula_in_P_all,BrNa,stoichiometric,2.69353744,True,matched,P-resolved,JVASP-1951,icsd+volume,-0.018255127313782833,,1.0,1.0
+NZ25,ejm-37-889-2025-t02.xlsx row 38,CsBrg,CsBrg,1.6984,79.34,Sprockhoff (1903),BrCs,formula_not_in_P_all,,,,,,,,,,,,
+NZ25,ejm-37-889-2025-t02.xlsx row 39,CsBr,CsBr,1.703,79.34,Swanson et al. (1954),BrCs,formula_not_in_P_all,,,,,,,,,,,,
+NZ25,ejm-37-889-2025-t02.xlsx row 40,CsBr,CsBr,1.7095,79.34,Palik (1998),BrCs,formula_not_in_P_all,,,,,,,,,,,,
+NZ25,ejm-37-889-2025-t02.xlsx row 41,NH4Br,NH4Br,1.7108,66.89,Winchell and Winchell (1931),BrH4N,formula_in_P_all,BrH4N,stoichiometric,2.9268366400000003,True,matched,P-resolved,JVASP-12552,icsd+volume,-0.01180763233290959,,1.0,1.0
+NZ25,ejm-37-889-2025-t02.xlsx row 42,NH4Br,NH4Br,1.712,66.89,Haase (1931); Weast et al. (1985),BrH4N,formula_in_P_all,BrH4N,stoichiometric,2.9309439999999998,True,matched,P-resolved,JVASP-12552,icsd+volume,-0.01180763233290959,,1.0,1.0
+NZ25,ejm-37-889-2025-t02.xlsx row 43,NH4Br,NH4Br,1.7123,66.89,Swanson and Fuyat (1953),BrH4N,formula_in_P_all,BrH4N,stoichiometric,2.93197129,True,matched,P-resolved,JVASP-12552,icsd+volume,-0.01180763233290959,,1.0,1.0
+NZ25,ejm-37-889-2025-t02.xlsx row 44,BaBr2 ⋅ 2H2O,BaBr2 ⋅ 2H2O,1.72787,144.213,Dufet (1903),BaBr2H4O2,formula_not_in_P_all,,,,,,,,,,,,
+NZ25,ejm-37-889-2025-t02.xlsx row 45,BaBr2 ⋅ 2H2O,BaBr2 ⋅ 2H2O,1.728,144.213,Weast et al. (1985),BaBr2H4O2,formula_not_in_P_all,,,,,,,,,,,,
+NZ25,ejm-37-889-2025-t02.xlsx row 46,BaBr2 ⋅ 2H2O,BaBr2 ⋅ 2H2O,1.7266,144.213,Winchell and Winchell (1931),BaBr2H4O2,formula_not_in_P_all,,,,,,,,,,,,
+NZ25,ejm-37-889-2025-t02.xlsx row 47,LiBr,LiBr,1.784,41.64,Weast et al. (1985); Jaffe (1996),BrLi,formula_not_in_P_all,,,,,,,,,,,,
+NZ25,ejm-37-889-2025-t02.xlsx row 48,Cu4FBr(OH)6,Cu4FBr(OH)6,1.8405,179.125,Elliott et al. (2014),BrCu4FH6O6,formula_not_in_P_all,,,,,,,,,,,,
+NZ25,ejm-37-889-2025-t02.xlsx row 49,AgBre,AgBre,2.252,48.078,Barth (1930),AgBr,formula_in_P_all,AgBr,stoichiometric,5.071503999999999,True,matched,P-insensitive,JVASP-8583,icsd+volume+first_of_2,0.007285662829431099,0.007896418784578666,4.0,2.0
+NZ25,ejm-37-889-2025-t02.xlsx row 50,AgBre,AgBre,2.253,48.078,Weast et al. (1985),AgBr,formula_in_P_all,AgBr,stoichiometric,5.076009000000001,True,matched,P-insensitive,JVASP-8583,icsd+volume+first_of_2,0.007285662829431099,0.007896418784578666,4.0,2.0
+NZ25,ejm-37-889-2025-t03.xlsx row 2,AgNO3,AgNO3,1.7533,63.72,Swanson et al. (1955b),AgNO3,formula_in_P_all,AgNO3,stoichiometric,3.07406089,True,matched,P-resolved,JVASP-8165,icsd+volume,-0.03154184948868893,,1.0,1.0
+NZ25,ejm-37-889-2025-t03.xlsx row 3,AgNO3,AgNO3,1.7537,63.72,Weast et al. (1985),AgNO3,formula_in_P_all,AgNO3,stoichiometric,3.0754636900000003,True,matched,P-resolved,JVASP-8165,icsd+volume,-0.03154184948868893,,1.0,1.0
+NZ25,ejm-37-889-2025-t03.xlsx row 4,Ag2SO4,Ag2SO4,1.771,94.9,Swanson et al. (1957),Ag2O4S,formula_in_P_all,Ag2O4S,stoichiometric,3.1364409999999996,True,matched,P-resolved,JVASP-9727,icsd+volume,0.0254427365015237,,1.0,1.0
+NZ25,ejm-37-889-2025-t03.xlsx row 5,Ag2SO4,Ag2SO4,1.7727,94.9,Wulff and Schaller (1934),Ag2O4S,formula_in_P_all,Ag2O4S,stoichiometric,3.1424652899999996,True,matched,P-resolved,JVASP-9727,icsd+volume,0.0254427365015237,,1.0,1.0
+NZ25,ejm-37-889-2025-t03.xlsx row 6,Ag(Fe2.88 Al0.12)(SO4)2(OH)6,Ag(Fe2.88 Al0.12)(SO4)2(OH)6,1.8497,257.193,Fairchild (1933),Ag25Al3Fe72H150O350S50,formula_not_in_P_all,,,,,,,,,,,,
+NZ25,ejm-37-889-2025-t03.xlsx row 7,AgFe3(SO4)2(OH)6,AgFe3(SO4)2(OH)6,1.8562,258.353,May et al. (1973),AgFe3H6O14S2,formula_not_in_P_all,,,,,,,,,,,,
+NZ25,ejm-37-889-2025-t03.xlsx row 8,Ag(Fe2.88 Al0.12)(SO4)2(OH)6,Ag(Fe2.88 Al0.12)(SO4)2(OH)6,1.865,257.193,Winchell (1933) cited after Hellwege and Hellwege (1962),Ag25Al3Fe72H150O350S50,formula_not_in_P_all,,,,,,,,,,,,
+NZ25,ejm-37-889-2025-t03.xlsx row 9,Ag3PO4,Ag3PO4,1.975,108.515,Swanson et al. (1955b),Ag3O4P,formula_in_P_all,Ag3O4P,stoichiometric,3.9006250000000002,True,matched,P-resolved,JVASP-9585,icsd+volume,0.019098904883896043,,1.0,1.0
+NZ25,ejm-37-889-2025-t03.xlsx row 10,AgCl,AgCl,2.0615,42.653,Hellwege and Hellwege (1962),AgCl,formula_in_P_all,AgCl,stoichiometric,4.249782250000001,True,matched,P-ambiguous,JVASP-1954,icsd+volume+first_of_3,0.004362459388613196,0.004944151208858154,4.0,3.0
+NZ25,ejm-37-889-2025-t03.xlsx row 11,AgCl,AgCl,2.0622,42.653,Wernicke (1871),AgCl,formula_in_P_all,AgCl,stoichiometric,4.252668839999999,True,matched,P-ambiguous,JVASP-1954,icsd+volume+first_of_3,0.004362459388613196,0.004944151208858154,4.0,3.0
+NZ25,ejm-37-889-2025-t03.xlsx row 12,AgCl,AgCl,2.071,42.653,Winchell and Winchell (1931) cited afterHellwege and Hellwege (1962),AgCl,formula_in_P_all,AgCl,stoichiometric,4.289041000000001,True,matched,P-ambiguous,JVASP-1954,icsd+volume+first_of_3,0.004362459388613196,0.004944151208858154,4.0,3.0
+NZ25,ejm-37-889-2025-t03.xlsx row 13,(Ag3Hg)(V0.7 As0.3O4),(Ag3Hg)(V0.7 As0.3O4),2.3667,138.76,Sarp et al. (2003),Ag30As3Hg10O40V7,formula_not_in_P_all,,,,,,,,,,,,

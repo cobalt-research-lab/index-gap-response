@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "scripts/strain/run_crystal.py", line 269, in <module>
+    main()
+    ~~~~^^
+  File "scripts/strain/run_crystal.py", line 261, in main
+    run_primary(cr)
+    ~~~~~~~~~~~^^^^
+  File "scripts/strain/run_crystal.py", line 224, in run_primary
+    pl = cr.ladder('PBE', start_density=lad['ladder'][lad['chosen']]['density']); progress_note(jid, 'pbe_ladder')
+  File "scripts/strain/run_crystal.py", line 134, in ladder
+    calc, info = scf(a, level, None, scf_mesh, self.logdir, state)
+                 ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "scripts/strain/run_crystal.py", line 56, in scf
+    info['attempts'].append({'mixer': list(mx), 'converged': ok, 'niter': int(calc.scf.niter) if calc.scf else None,
+                                                                                                 ^^^^^^^^
+AttributeError: 'ASECalculator' object has no attribute 'scf'
