@@ -1,6 +1,6 @@
 # index-gap-response
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24704669.svg)](https://doi.org/10.5281/zenodo.24704669)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24840546.svg)](https://doi.org/10.5281/zenodo.24840546)
 
 Code, frozen protocol, run outputs and derived data for the paper *Within-crystal and cross-material
 contributions to the computed refractive index–band gap trade-off* (in preparation for npj Computational
@@ -41,7 +41,7 @@ Computational Materials), 2026. \*These authors contributed equally.
 All authors: Texas Academy of Mathematics and Science, University of North Texas, Denton, TX, USA.
 Corresponding author: Aneesh Karavadi (aneeshkaravadi@my.unt.edu).
 
-Archived on Zenodo: version 1.0.0, DOI [10.5281/zenodo.24704669](https://doi.org/10.5281/zenodo.24704669) (all versions: [10.5281/zenodo.24704668](https://doi.org/10.5281/zenodo.24704668)).
+Archived on Zenodo: version 2.0.0, DOI [10.5281/zenodo.24840546](https://doi.org/10.5281/zenodo.24840546); version 1.0.0, DOI [10.5281/zenodo.24704669](https://doi.org/10.5281/zenodo.24704669) (all versions: [10.5281/zenodo.24704668](https://doi.org/10.5281/zenodo.24704668)).
 
 Machine-readable metadata: `CITATION.cff` and `.zenodo.json`.
 
